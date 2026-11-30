@@ -2,6 +2,16 @@
 main p, article p, .wrap p, .content p {max-width:none;text-align:justify;text-justify:inter-word;hyphens:none;overflow-wrap:break-word}
 main p:is(.eyebrow,.caption,.citation-text,.access-note,.library-method,.bio-diagram-note),article p:is(.eyebrow,.caption,.citation-text,.access-note),.wrap p:is(.eyebrow,.caption,.citation-text,.access-note,.library-method,.bio-diagram-note),figure p,nav p,.hero p,.tile p:has(> a:only-child),p:has(> button),p:has(> input){text-align:start}
 .profile-list li{hyphens:none}
+</style><style id="academic-responsive-prose">
+/* Justify only where the actual reading column is sufficiently wide. */
+main,article,section,.tile,.card,.record,.lex-content{container-type:inline-size}
+.grid p,.video-grid p,.inventory-grid p,.lex-source p,.lex-diagram p,.thought-source p,figcaption,td p,summary p{ text-align:start;word-spacing:normal;hyphens:none}
+@container (max-width: 560px){p:not(.library-intro):not(.thought-prose){text-align:start!important;word-spacing:normal;hyphens:none}}
+@media(max-width:650px){main p,article p,.wrap p,.content p,.wrap p.library-intro,.wrap .thought-register p.thought-prose{text-align:start!important;word-spacing:normal}}
+.grid:not(.editorial-grid){grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.grid>.tile,.video-grid>.tile{min-width:0;margin-bottom:0}
+.lex-panel{max-width:none;width:100%}
+.lex-definition{max-width:none}
 </style></head><body><header><a href="/">Instituto de Estudos Gordon H. Clark</a></header><main><h1>Interlocuções de Gordon Clark</h1><p>Estude a controvérsia Clark–Van Til e outras interlocuções filosóficas e teológicas, distinguindo fontes primárias e interpretações.</p><p><a href="/#debates">Consultar a seção completa no Instituto →</a></p><nav aria-label="Seções de pesquisa"><h2>Explore o acervo</h2><ul><li><a href="/biografia.html">Gordon Haddon Clark: biografia</a></li><li><a href="/biblioteca.html">Bibliografia e obras de Gordon H. Clark</a></li><li><a href="/filosofia.html">Filosofia de Gordon Haddon Clark</a></li><li><a href="/controversias.html">Interlocuções de Gordon Clark</a></li><li><a href="/arquivo.html">Arquivo histórico de Gordon H. Clark</a></li><li><a href="/indice-analitico.html">Índice analítico remissivo de Gordon Clark</a></li><li><a href="/lexico.html">Léxico filosófico clarkiano</a></li></ul></nav></main><footer>Instituto de Estudos Gordon H. Clark · Pesquisa independente</footer><!-- Cloudflare Web Analytics -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token":"568e79edd86a47df83a558d9708bfa3f"}'></script>
 <!-- End Cloudflare Web Analytics --></body></html>
