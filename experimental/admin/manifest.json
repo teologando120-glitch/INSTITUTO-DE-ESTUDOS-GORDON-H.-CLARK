@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "authorization": "004/2026",
+  "snapshot": "2026-12-01",
+  "repository": "teologando120-glitch/INSTITUTO-DE-ESTUDOS-GORDON-H.-CLARK",
+  "commit": "b285b924604553e7bcefa1cf4a6b4f5c5a064d77",
+  "tree": "f45dc2b0f71d29ed24149a6fcc3e8c1a35ac7b6b",
+  "files": [
+    {
+      "path": ".nojekyll",
+      "mode": "100644",
+      "bytes": 0,
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "mode": "100644",
+      "bytes": 791,
+      "git_blob_sha": "9fcee10587fb8cdce426bcf458ed34d712b17d5d"
+    },
+    {
+      "path": "README.txt",
+      "mode": "100644",
+      "bytes": 794,
+      "git_blob_sha": "b254aa7cb522e8f80f07423241975a670f89f15a"
+    },
+    {
+      "path": "_headers",
+      "mode": "100644",
+      "bytes": 214,
+      "git_blob_sha": "8d5b0373cbee79dd34aa31737096eb13d7474ffd"
+    },
+    {
+      "path": "analytical-index.js",
+      "mode": "100644",
+      "bytes": 9122,
+      "git_blob_sha": "4d952f4882b49ec84bac9ec3afe6fca0c5cadb11"
+    },
+    {
+      "path": "arquivo.html",
+      "mode": "100644",
+      "bytes": 5965,
+      "git_blob_sha": "4aaeae6a985bd85f25b6a963430189105058382d"
+    },
+    {
+      "path": "bibliografia.html",
+      "mode": "100644",
+      "bytes": 262,
+      "git_blob_sha": "7eeae4638df1900de72dfda2eadf93287b84be33"
+    },
+    {
+      "path": "biblioteca.html",
+      "mode": "100644",
+      "bytes": 6174,
+      "git_blob_sha": "f0ee6bac2134e6e17abb2d9b570c1986a3a24aba"
+    },
+    {
+      "path": "biografia.html",
+      "mode": "100644",
+      "bytes": 6328,
+      "git_blob_sha": "d30e021180c4eec5a68484ce5b72bc039faa5bce"
+    },
+    {
+      "path": "clark-vantil.csv",
+      "mode": "100644",
+      "bytes": 4202,
+      "git_blob_sha": "8041eca764173533f3d0696d6c715cf8017889eb"
+    },
+    {
+      "path": "clark_v7_preview.html",
+      "mode": "100644",
+      "bytes": 43573,
+      "git_blob_sha": "362ca66513508c585503ee3629343668b5899bdd"
+    },
+    {
+      "path": "controversias.html",
+      "mode": "100644",
+      "bytes": 8366,
+      "git_blob_sha": "440145b1b65468a4f907a4ced6dc2be61ee7ed50"
+    },
+    {
+      "path": "correspondencia-clark-vantil.html",
+      "mode": "100644",
+      "bytes": 15495,
+      "git_blob_sha": "9b0dc17c893db6c78f542d33df5fa6f2b4c18fef"
+    },
+    {
+      "path": "data.js",
+      "mode": "100644",
+      "bytes": 2451,
+      "git_blob_sha": "4c6bc861d9a2d8e10dab581bd7c2133449a2eb24"
+    },
+    {
+      "path": "filosofia.html",
+      "mode": "100644",
+      "bytes": 6081,
+      "git_blob_sha": "c308edc097d491727cc3342f2a7f728b57f6444e"
+    },
+    {
+      "path": "google26b5d9920604077f.html",
+      "mode": "100644",
+      "bytes": 53,
+      "git_blob_sha": "4d43d29ab275bab4e08c8532a4b45bb14e722f48"
+    },
+    {
+      "path": "icon192.png",
+      "mode": "100644",
+      "bytes": 2813,
+      "git_blob_sha": "552899ea21bde6aff9d3ab503863dcf6fecf9421"
+    },
+    {
+      "path": "icon512.png",
+      "mode": "100644",
+      "bytes": 7696,
+      "git_blob_sha": "57330d84de78f41909b49d530a550b1b7577868d"
+    },
+    {
+      "path": "index.html",
+      "mode": "100644",
+      "bytes": 421469,
+      "git_blob_sha": "33bf1bdacfe1fb77bca047cd7cb82dd891058f66"
+    },
+    {
+      "path": "indice-analitico.html",
+      "mode": "100644",
+      "bytes": 6061,
+      "git_blob_sha": "b8f7ec7cba9979abe6e7b025d482208cf92a4f76"
+    },
+    {
+      "path": "lexico.html",
+      "mode": "100644",
+      "bytes": 172857,
+      "git_blob_sha": "aa1576adc262443c124f80650541893ff53ebdef"
+    },
+    {
+      "path": "local-corpus.js",
+      "mode": "100644",
+      "bytes": 10977,
+      "git_blob_sha": "48a077b021b2ed3ded17d9092192502e27564037"
+    },
+    {
+      "path": "logo-classico.svg",
+      "mode": "100644",
+      "bytes": 1660,
+      "git_blob_sha": "9be54c142e871a6b8aec7a054d394cea5eaf4f58"
+    },
+    {
+      "path": "manifest.json",
+      "mode": "100644",
+      "bytes": 556,
+      "git_blob_sha": "cd443dc34c479a9e4ced62400844f31a3546b609"
+    },
+    {
+      "path": "pix-institucional.svg",
+      "mode": "100644",
+      "bytes": 7221,
+      "git_blob_sha": "8f94479c6347380072672dfea9a88095dee55f48"
+    },
+    {
+      "path": "research-dossier.js",
+      "mode": "100644",
+      "bytes": 4819,
+      "git_blob_sha": "7174cd619a98b7f115f26c2defc75eafab1de164"
+    },
+    {
+      "path": "robots.txt",
+      "mode": "100644",
+      "bytes": 83,
+      "git_blob_sha": "6f0961f7368a384364c75df7e3883758b8a07e1e"
+    },
+    {
+      "path": "sitemap.xml",
+      "mode": "100644",
+      "bytes": 702,
+      "git_blob_sha": "d64c02bb0010d3987c2a189efefa9957bc517b87"
+    },
+    {
+      "path": "sw.js",
+      "mode": "100644",
+      "bytes": 1319,
+      "git_blob_sha": "7a49cc4af0e8f5273cc3e808c21352ce4cc4a8fb"
+    },
+    {
+      "path": "westminster.html",
+      "mode": "100644",
+      "bytes": 16594,
+      "git_blob_sha": "039f5fccdfb1a69008c8b2ce1dde679990d50455"
+    }
+  ],
+  "note": "Inventário verificável do commit, não substitui cópia independente dos bytes."
+}
