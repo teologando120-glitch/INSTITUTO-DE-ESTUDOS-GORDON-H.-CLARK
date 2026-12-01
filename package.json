@@ -1,0 +1,8 @@
+{
+  "name": "ieghc-experimental-admin",
+  "version": "0.6.0",
+  "private": true,
+  "dependencies": {
+    "@cloudflare/pages-plugin-cloudflare-access": "1.0.5"
+  }
+}

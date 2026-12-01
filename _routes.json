@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "include": [
+    "/experimental/admin",
+    "/experimental/admin/*"
+  ],
+  "exclude": []
+}

@@ -46,3 +46,20 @@ Testes desta revisão:
 Sintaxe JS validada. Teste em navegador real da revisão ainda pendente.
 
 Verificação complementar: os 339 registros passam pela geração/preservação de identificadores sem alteração de seus dados originais. Testes simulados de interface: 188 registros na lista; sem campo chave e menu de tipos; cadastro e geração automática pela interface; link sem JSON; formulário preserva primeiro registro library; formulário preserva primeiro registro lexicon; formulário preserva primeiro registro index; formulário preserva primeiro registro encyclopedia; preserva metadados de verbete extenso; ficha sem código manual; exportação integral válida; reimportação válida.
+
+## Central integrada — 006/2026
+Abra index.html da raiz do ZIP extraído e clique ADM no cabeçalho. A central abre home.html. Escolha Biblioteca, Léxico, Índice ou Enciclopédia para abrir o editor simplificado. Os demais módulos são atalhos de consulta. Serviços financeiros e documentos permanecem nos provedores originais. Salve uma cópia de seus rascunhos antes de trocar de página. O login local não existe e não é evidência de segurança.
+
+### Preparação online (não ativada)
+Middleware de Cloudflare Pages Functions com plugin oficial Access, conferência do e-mail institucional após validação JWT e bloqueio de gravações. Ausência de configuração produz 503; identidade não autorizada produz 403. O plugin precisa ser instalado no build; _routes.json deve estar na saída publicada e Functions efetivamente habilitadas. Não use publicação estática sem Functions como ambiente privado. Rotas administrativas excluídas do cache PWA. Nenhum segredo armazenado; repositório público.
+
+### Ativação pelo diretor — autorização futura
+1. Confirme titularidade do Cloudflare e ramo de produção main. Preferir projeto separado protegido; verificar todos os endereços pages.dev, previews e domínio próprio se necessário.
+2. Configure Cloudflare Access em ambiente isolado, política Allow somente para o e-mail institucional, sem Bypass. Configure MFA no provedor de identidade; código por e-mail sozinho não é MFA. Nunca informe senha ou token por chat.
+3. Configure IEGHC_ACCESS_DOMAIN (https://...cloudflareaccess.com), IEGHC_ACCESS_AUD (AUD da aplicação Access) e IEGHC_ADMIN_EMAIL (e-mail institucional), exclusivamente no projeto de teste.
+4. Instale dependência npm e configure build e Functions. Não publique node_modules, credenciais ou arquivos de ambiente. Verifique rotas e saída estática.
+5. Teste sem sessão, conta incorreta, conta autorizada, logout, expiração, URLs diretas dos JS/HTML, paths alternativos, previews, ausência de configuração e cabeçalhos no-store. Não considerar seguro antes desses testes. Sem endpoint de escrita. A futura aba ADM de produção deverá apontar para o ambiente protegido somente após autorização e validação.
+
+Referências: https://developers.cloudflare.com/pages/functions/plugins/cloudflare-access/ e https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/ .
+
+Testes estáticos e unitários: noConfig, invalidDomain, invalidAudience, invalidAdmin, authorized, otherDenied, noIdentityDenied, serviceDenied, writeDenied, nav, cacheExcluded, editorQuery, allModules. Compilação do build, validação JWT com plugin real, navegador e autenticação online pendentes.

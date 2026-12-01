@@ -1,0 +1,3 @@
+export function accessConfig(env){const domain=String(env?.IEGHC_ACCESS_DOMAIN??"").trim(),aud=String(env?.IEGHC_ACCESS_AUD??"").trim(),email=String(env?.IEGHC_ADMIN_EMAIL??"").trim().toLowerCase();if(!/^https:\/\/[a-z0-9-]+\.cloudflareaccess\.com$/.test(domain)||!(/^[a-f0-9]{64}$/i.test(aud))||email!=="institutogordonhaddonclark@gmail.com")return null;return {domain,aud,email};}
+export function identityAllowed(data,config){const p=data?.cloudflareAccess?.JWT?.payload;return !!config&&typeof p?.email==="string"&&p.email.trim().toLowerCase()===config.email&&typeof p.sub==="string"&&p.sub.length>0&&p.type!=="service";}
+export function readOnly(method){return method==="GET"||method==="HEAD";}
