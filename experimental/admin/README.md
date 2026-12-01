@@ -5,7 +5,7 @@
 ## Usar sem IA
 No GitHub, selecione o ramo experimental-admin-004, Code > Download ZIP, extraia e abra experimental/admin/index.html. Os scripts locais funcionam sem serviços externos. Se o navegador restringir arquivos locais, execute python -m http.server 8000 na raiz extraída e abra http://localhost:8000/experimental/admin/.
 
-Selecione uma coleção, pesquise e escolha um registro. Edite os campos ou aplique JSON avançado, salve o rascunho na sessão e exporte o conjunto JSON. A exportação de registro individual é para consulta/revisão; a importação atual aceita somente o conjunto integral. Para continuar outra sessão, importe o conjunto salvo. Antes de fechar, exporte as alterações. Não confunda rascunho com publicação. Restaurar base elimina rascunhos da sessão, não arquivos do repositório.
+Selecione uma coleção, pesquise e escolha um registro. Edite os campos ou aplique JSON avançado, salve o rascunho na sessão e exporte o conjunto JSON. É possível exportar e importar tanto o conjunto integral quanto um registro individual. A importação individual exige confirmação, salva como rascunho e rejeita duplicatas ou versões de origem incompatíveis. Para continuar outra sessão, importe o conjunto salvo. Antes de fechar, exporte as alterações. Não confunda rascunho com publicação. Restaurar base elimina rascunhos da sessão, não arquivos do repositório.
 
 ## Origem
 Commit b285b924604553e7bcefa1cf4a6b4f5c5a064d77. Extração das estruturas realmente usadas pelo portal: catalog(), documentedLexicon, GHC_ANALYTICAL.rows, entries. 188 bibliográficos, 111 verbetes, 29 referências analíticas, 11 fichas enciclopédicas. Todos os campos originais são preservados em raw; metadados do índice também. IDs locais de migração não substituem os identificadores originais. Os campos posicionais do léxico variam entre registros; os campos avançados permitem preservar os detalhes. Não há revisão acadêmica automática das fontes ou deduplicação semântica.
@@ -22,7 +22,8 @@ Commit b285b924604553e7bcefa1cf4a6b4f5c5a064d77. Extração das estruturas realm
 - importação com ID duplicado rejeitada
 - schema incompatível rejeitado
 - Sintaxe do JavaScript de interface e snapshot validada.
-Testes de navegador, responsividade, fluxo completo de download/importação, segurança e publicação ainda não executados. Validação estrutural não garante precisão acadêmica.
+- Fluxos de interface simulados em JavaScript com DOM simplificado: listagem inicial; pesquisa na interface; JSON sincronizado; edição simulada salva; exportação individual simulada; importação individual simulada; exportação total simulada; restauração simulada.
+Testes em navegador real, responsividade, gravação efetiva de arquivos no dispositivo, segurança e publicação ainda não executados. Validação estrutural não garante precisão acadêmica.
 
 ## Próximas etapas (nova autorização)
 Validar UI real com dados de teste. Definir integração OAuth GitHub/Decap ou alternativa equivalente, identidade do diretor, endpoints de escrita autorizados, proteção de previews, dados privados fora do repositório público e cache administrativo excluído. Integrar dados ao portal somente após testes de paridade de busca, referências, links, idiomas e revisão editorial. Nunca armazenar senha ou token no HTML.
