@@ -10,5 +10,16 @@ function validateStore(v){let e=[];if(!plain(v)||v.schemaVersion!==1||!plain(v.c
 function replace(store,k,id,raw,newId){if(!kinds.includes(k))throw Error("Coleção inválida");let v=clone(store),rows=v.collections[k],i=id===null?-1:rows.findIndex(x=>x.id===id);if(id!==null&&i<0)throw Error("Registro não localizado.");const item={id:id??newId,state:"draft",raw:clone(raw)};if(i<0)rows.push(item);else rows[i]=item;const errors=validateStore(v);if(errors.length)throw Error(errors.slice(0,10).join("\n"));return v;}
 function search(store,k,q){const tokens=norm(q.trim()).split(/\s+/).filter(Boolean);return store.collections[k].filter(x=>tokens.every(t=>norm(JSON.stringify(x.raw)).includes(t)))}
 function blank(k){return k==="library"?{en:"",pt:"",key:"",author:"",kind:"book",years:[],editions:[],links:[],notes:[]}:k==="lexicon"?["","","","","",""]:k==="index"?["","","","","",""]:["","","","","","","","","",""]}
-root.IEGHC_CORE={kinds,clone,title,original,validateRaw,validateStore,replace,search,blank};
+
+// Identificadores estáveis: registros existentes mantêm suas chaves.
+const canonical=s=>norm(s??"").replace(/[’'‘]/g,"").replace(/[^\p{L}\p{N}]+/gu," ").trim();
+const authorKey=s=>{const a=canonical(s);return /^(gordon (h|haddon) clark|clark gordon (h|haddon))$/.test(a)?"gordon haddon clark":a};
+const slug=s=>canonical(s).replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,110).replace(/-$/,"")||"registro";
+function prepare(store,k,id,raw){const v=clone(raw),rows=store.collections[k],old=id===null?null:rows.find(x=>x.id===id);if(id!==null&&!old)throw Error("Registro não localizado.");
+if(k==="library"){if(!nonempty(v.pt)||!nonempty(v.en)||!nonempty(v.author)||!nonempty(v.kind))throw Error("Preencha título em português, título original, autor e tipo de registro.");const titles=[canonical(v.en),canonical(v.pt)].filter(Boolean);const duplicate=rows.find(x=>x.id!==id&&authorKey(x.raw.author)===authorKey(v.author)&&[canonical(x.raw.en),canonical(x.raw.pt)].some(t=>titles.includes(t)));if(duplicate)throw Error("Já existe uma obra com esse título e autor: "+title(k,duplicate.raw)+". Edite o registro existente e acrescente a nova edição.");if(old)v.key=old.raw.key;else{const used=new Set(rows.map(x=>canonical(x.raw.key)));let key=canonical(v.en)||slug(v.pt);if(used.has(canonical(key)))key=key+" "+canonical(v.author);const stem=key;let n=2;while(used.has(canonical(key)))key=stem+" "+n++;v.key=key;}if(nonempty(v.year)&&Array.isArray(v.years)&&!v.years.includes(v.year))v.years.push(v.year);}
+if(k==="encyclopedia"){if(!nonempty(v[1]))throw Error("Preencha o título em português.");if(old)v[0]=old.raw[0];else{const used=new Set(rows.map(x=>canonical(x.raw[0])));let key=slug(v[1]);if(used.has(canonical(key)))throw Error("Já existe uma ficha com identificador equivalente. Consulte a ficha existente.");v[0]=key;}}
+return v;}
+function draftId(store,k){const used=new Set(kinds.flatMap(n=>store.collections[n].map(x=>x.id)));let id;do{id=k+"-draft-"+(globalThis.crypto?.randomUUID?.()??(Date.now().toString(36)+"-"+Math.random().toString(36).slice(2,12)))}while(used.has(id));return id;}
+
+root.IEGHC_CORE={kinds,clone,title,original,validateRaw,validateStore,replace,search,blank,prepare,draftId,canonical};
 })(typeof globalThis!=="undefined"?globalThis:this);

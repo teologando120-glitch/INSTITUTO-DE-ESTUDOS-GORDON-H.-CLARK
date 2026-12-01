@@ -30,3 +30,17 @@ Validar UI real com dados de teste. Definir integração OAuth GitHub/Decap ou a
 
 ## Recuperação
 O manifesto 004 permanece disponível. A cópia externa integral continua pendente; baixe a versão fixa https://github.com/teologando120-glitch/INSTITUTO-DE-ESTUDOS-GORDON-H.-CLARK/archive/b285b924604553e7bcefa1cf4a6b4f5c5a064d77.zip e guarde fora do GitHub. Para histórico completo: git clone --mirror https://github.com/teologando120-glitch/INSTITUTO-DE-ESTUDOS-GORDON-H.-CLARK.git IEGHC.git; git -C IEGHC.git bundle create ../IEGHC-repositorio.bundle --all. Verifique o bundle antes de confiar nele.
+
+## Revisão de usabilidade — autorização direta do diretor, 01/12/2026
+A interface não requer códigos ou edição JSON. Chaves bibliográficas e identificadores de fichas novos são gerados automaticamente; identificadores existentes permanecem estáveis. Tipos de registro e classificação do índice são menus em português. Anos, edições, links e notas são linhas de formulário com botões Adicionar/Remover. Campos obrigatórios têm asterisco. Metadados não exibidos permanecem no registro original. A função de duplicidade compara títulos normalizados e autoria, não substitui curadoria bibliográfica. Para continuar uma sessão, use Salvar cópia do acervo e Abrir cópia salva. Arquivo interno continua JSON, sem exigir edição manual. Nenhuma publicação, autenticação ou persistência automática foi adicionada.
+
+Testes desta revisão:
+- base íntegra
+- chave automática e ano
+- chave original preservada
+- duplicata mesmo autor e título rejeitada
+- identificador de enciclopédia automático
+- identificadores novos distintos
+- nenhum campo técnico na interface
+- base original continua sem rascunhos
+Sintaxe JS validada. Teste em navegador real da revisão ainda pendente.
