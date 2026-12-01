@@ -5,10 +5,10 @@
 ## Usar sem IA
 No GitHub, selecione o ramo experimental-admin-004, Code > Download ZIP, extraia e abra experimental/admin/index.html. Os scripts locais funcionam sem serviços externos. Se o navegador restringir arquivos locais, execute python -m http.server 8000 na raiz extraída e abra http://localhost:8000/experimental/admin/.
 
-Selecione uma coleção, pesquise e escolha um registro. Edite os campos ou aplique JSON avançado, salve o rascunho na sessão e exporte o conjunto JSON. É possível exportar e importar tanto o conjunto integral quanto um registro individual. A importação individual exige confirmação, salva como rascunho e rejeita duplicatas ou versões de origem incompatíveis. Para continuar outra sessão, importe o conjunto salvo. Antes de fechar, exporte as alterações. Não confunda rascunho com publicação. Restaurar base elimina rascunhos da sessão, não arquivos do repositório.
+Selecione uma coleção, pesquise e escolha um registro. Edite os campos comuns, salve o rascunho na sessão e use Salvar cópia do acervo. Não é preciso manipular JSON. É possível exportar e importar tanto o conjunto integral quanto um registro individual. A importação individual exige confirmação, salva como rascunho e rejeita duplicatas ou versões de origem incompatíveis. Para continuar outra sessão, importe o conjunto salvo. Antes de fechar, exporte as alterações. Não confunda rascunho com publicação. Restaurar base elimina rascunhos da sessão, não arquivos do repositório.
 
 ## Origem
-Commit b285b924604553e7bcefa1cf4a6b4f5c5a064d77. Extração das estruturas realmente usadas pelo portal: catalog(), documentedLexicon, GHC_ANALYTICAL.rows, entries. 188 bibliográficos, 111 verbetes, 29 referências analíticas, 11 fichas enciclopédicas. Todos os campos originais são preservados em raw; metadados do índice também. IDs locais de migração não substituem os identificadores originais. Os campos posicionais do léxico variam entre registros; os campos avançados permitem preservar os detalhes. Não há revisão acadêmica automática das fontes ou deduplicação semântica.
+Commit b285b924604553e7bcefa1cf4a6b4f5c5a064d77. Extração das estruturas realmente usadas pelo portal: catalog(), documentedLexicon, GHC_ANALYTICAL.rows, entries. 188 bibliográficos, 111 verbetes, 29 referências analíticas, 11 fichas enciclopédicas. Todos os campos originais são preservados em raw; metadados do índice também. IDs locais de migração não substituem os identificadores originais. Os campos posicionais do léxico variam entre registros; os metadados adicionais não exibidos são preservados automaticamente. Não há revisão acadêmica automática das fontes ou deduplicação semântica.
 
 ## Testes executados nesta etapa
 - paridade de todas as coleções
@@ -44,3 +44,5 @@ Testes desta revisão:
 - nenhum campo técnico na interface
 - base original continua sem rascunhos
 Sintaxe JS validada. Teste em navegador real da revisão ainda pendente.
+
+Verificação complementar: os 339 registros passam pela geração/preservação de identificadores sem alteração de seus dados originais. Testes simulados de interface: 188 registros na lista; sem campo chave e menu de tipos; cadastro e geração automática pela interface; link sem JSON; formulário preserva primeiro registro library; formulário preserva primeiro registro lexicon; formulário preserva primeiro registro index; formulário preserva primeiro registro encyclopedia; preserva metadados de verbete extenso; ficha sem código manual; exportação integral válida; reimportação válida.
