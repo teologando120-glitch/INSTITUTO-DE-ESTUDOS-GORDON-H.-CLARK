@@ -890,6 +890,103 @@ const GHC_EDITION_RADAR = {
       "recorded": "2026-12-01",
       "notePT": "Reúne Sanctification e Today’s Evangelism. Data de referência bibliográfica: 2012. Data da edição comercial específica não necessariamente coincidente.",
       "noteEN": "Combines Sanctification and Today's Evangelism. Bibliographic reference year: 2012. The specific commercial edition may differ."
+    },
+    {
+      "language": "es",
+      "publisher": "Traducciones al español de Vincent Cheung – Gordon Clark & otros",
+      "translator": "Raul Loyola Román",
+      "sourceType": "independent-translation",
+      "recorded": "2026-12-01",
+      "id": "es-intro-intellectualism",
+      "work": "An Introduction to Christian Philosophy",
+      "title": "Intelectualismo bíblico",
+      "status": "partial",
+      "format": "excerpt",
+      "year": 2012,
+      "source": "https://cheungyclarkenespanol.wordpress.com/2012/09/28/intelectualismo-biblico/",
+      "notePT": "Publicação digital de 28 set. 2012; indica pp. 318–320 da edição inglesa da Trinity Foundation. Cotejo e autorização pendentes.",
+      "noteEN": "Online posting dated Sep. 28, 2012; cites pp. 318–320 of the Trinity Foundation English edition. Collation and authorization pending."
+    },
+    {
+      "language": "es",
+      "publisher": "Traducciones al español de Vincent Cheung – Gordon Clark & otros",
+      "translator": "Raul Loyola Román",
+      "sourceType": "independent-translation",
+      "recorded": "2026-12-01",
+      "id": "es-determinism-responsibility",
+      "work": "Determinism and Responsibility",
+      "title": "Determinismo y responsabilidad",
+      "status": "partial",
+      "format": "article",
+      "year": 2013,
+      "source": "https://cheungyclarkenespanol.wordpress.com/2013/11/25/determinismo-y-responsabilidad/",
+      "additionalSource": "https://www.trinityfoundation.org/journal.php?id=75",
+      "notePT": "Publicado digitalmente em 25 nov. 2013; remete ao artigo inglês da Trinity Foundation. Não é edição integral da coletânea Essays on Ethics and Politics. Cotejo e autorização pendentes.",
+      "noteEN": "Online posting dated Nov. 25, 2013; links to the English Trinity Foundation article. Not a complete edition of Essays on Ethics and Politics. Collation and authorization pending."
+    },
+    {
+      "language": "es",
+      "publisher": "Traducciones al español de Vincent Cheung – Gordon Clark & otros",
+      "translator": "Raul Loyola Román",
+      "sourceType": "independent-translation",
+      "recorded": "2026-12-01",
+      "id": "es-cosmological-argument",
+      "work": "The Cosmological Argument",
+      "title": "El argumento cosmológico",
+      "status": "partial",
+      "format": "excerpt",
+      "year": 2014,
+      "source": "https://cheungyclarkenespanol.wordpress.com/2014/05/29/el-argumento-cosmologico/",
+      "notePT": "Publicado digitalmente em 29 maio 2014; assinado Loja, 9 dez. 2012. Fonte indicada genericamente: Trinity Foundation. Obra de origem e extensão a cotejar; autorização não verificada.",
+      "noteEN": "Posted May 29, 2014; signed Loja, Dec. 9, 2012. Trinity Foundation cited generically. Original work and extent await collation; authorization unverified."
+    },
+    {
+      "language": "es",
+      "publisher": "Traducciones al español de Vincent Cheung – Gordon Clark & otros",
+      "translator": "Raul Loyola Román",
+      "sourceType": "independent-translation",
+      "recorded": "2026-12-01",
+      "id": "es-capital-punishment-lead",
+      "work": "Capital Punishment",
+      "title": "Pena de muerte",
+      "status": "investigating",
+      "format": "article",
+      "year": 2014,
+      "source": "https://cheungyclarkenespanol.wordpress.com/2014/10/16/pena-de-muerte/",
+      "additionalSource": "https://www.trinitylectures.org/essays-on-ethics-and-politics-p-77.html",
+      "notePT": "Página de 16 out. 2014 identifica Clark e o tradutor; texto vinculado não examinado. A coletânea inglesa contém Capital Punishment e Capital Punishment and the Bible; correspondência exata pendente.",
+      "noteEN": "Posting dated Oct. 16, 2014 credits Clark and the translator; linked text not inspected. English collection contains both Capital Punishment and Capital Punishment and the Bible; exact match pending."
+    },
+    {
+      "id": "es-defense-lead",
+      "work": "In Defense of Theology",
+      "language": "es",
+      "title": "En defensa de la teología",
+      "publisher": "Distribuição digital independente; editora espanhola não identificada",
+      "translator": "Raul Loyola Román",
+      "status": "investigating",
+      "format": "book",
+      "source": "https://es.scribd.com/doc/312441534/En-Defensa-de-La-Teologia-p",
+      "sourceType": "third-party-document",
+      "recorded": "2026-12-01",
+      "notePT": "Documento de 101 páginas com créditos e sumário; a página editorial menciona direitos da edição portuguesa, não espanhola. Integralidade, data e autorização não verificadas. Referência documental, não indicação de download.",
+      "noteEN": "101-page document with credits and contents; copyright notice refers to Portuguese, not Spanish rights. Completeness, date and authorization unverified. Documentary reference, not a download recommendation."
+    },
+    {
+      "id": "zh-man-chapters",
+      "work": "The Biblical Doctrine of Man",
+      "language": "zh",
+      "title": "圣经的人论 — 第5–7章",
+      "publisher": "基督教教育网",
+      "translator": "基督教教育网",
+      "status": "partial",
+      "format": "excerpt",
+      "source": "https://jidujiaojiaoyu.org/%E4%BA%8C%E5%88%86%E6%B3%95%E4%B8%8E%E4%B8%89%E5%88%86%E6%B3%95%EF%BD%9C%E3%80%8A%E5%9C%A3%E7%BB%8F%E7%9A%84%E4%BA%BA%E8%AE%BA%E3%80%8B%E7%AC%AC7%E7%AB%A0%EF%BD%9Cgordon-h-clark/",
+      "additionalSource": "https://jidujiaojiaoyu.org/%E5%85%88%E9%AA%8C%E8%AE%BA%EF%BD%9C%E3%80%8A%E5%9C%A3%E7%BB%8F%E7%9A%84%E4%BA%BA%E8%AE%BA%E3%80%8B%E7%AC%AC5%E7%AB%A0%EF%BD%9Cgordon-h-clark/",
+      "sourceType": "independent-translation",
+      "recorded": "2026-12-01",
+      "notePT": "Registro agrupado: capítulos 5 (apriorismo), 6 (behaviorismo) e 7 (dicotomia/tricotomia), acessíveis a partir do sumário. O cap. 7 indica a 2ª edição inglesa, Trinity Foundation, 1992, ISBN 0-940931-91-5 (não ISBN chinês). Sumário com 14 capítulos não comprova tradução integral. Autorização e país não verificados.",
+      "noteEN": "Grouped record: chapters 5 (apriorism), 6 (behaviorism), 7 (dichotomy/trichotomy), linked from the contents. Ch. 7 cites English 2nd ed., Trinity Foundation, 1992, ISBN 0-940931-91-5 (not a Chinese ISBN). A 14-chapter contents list does not prove a complete translation. Authorization and country unverified."
     }
   ],
   "history": [
@@ -906,6 +1003,13 @@ const GHC_EDITION_RADAR = {
       "count": 32,
       "pt": "Auditoria do catálogo completo de livros e e-books da Trinity Foundation: 32 registros editoriais acrescentados; formatos e coletâneas não representam obras autônomas adicionais. Estoque não presumido.",
       "en": "Audit of Trinity Foundation's full print and e-book catalogue: 32 editorial records added; formats and collections are not additional independent works. Stock not presumed."
+    },
+    {
+      "date": "2026-12-01",
+      "type": "audit",
+      "count": 6,
+      "pt": "Pesquisa hispânica e chinesa: quatro registros de tradução parcial (três em espanhol e um agrupado em chinês) e dois indícios espanhóis em investigação; nenhum novo lançamento editorial oficial comprovado.",
+      "en": "Spanish and Chinese research: four partial translation records (three Spanish and one grouped Chinese) and two Spanish leads under investigation; no new official publisher release established."
     }
   ],
   "sources": [
@@ -952,6 +1056,14 @@ const GHC_EDITION_RADAR = {
     [
       "Gordon H. Clark Foundation — Bibliography",
       "https://gordonhclark.com/wp-content/uploads/2021/06/Bibliography-of-the-Works-of-Gordon-H.-Clark.pdf"
+    ],
+    [
+      "Traducciones al español de Vincent Cheung – Gordon Clark & otros",
+      "https://cheungyclarkenespanol.wordpress.com/"
+    ],
+    [
+      "基督教教育网",
+      "https://jidujiaojiaoyu.org/"
     ]
   ]
 };
