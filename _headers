@@ -5,3 +5,41 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 /sw.js
   Cache-Control: no-cache
+
+# Leitura de arquivos publicos pelo painel administrativo; nenhuma credencial.
+/
+  Access-Control-Allow-Origin: https://experimental-admin-004.institutogordonclark.pages.dev
+  Vary: Origin
+/index.html
+  Access-Control-Allow-Origin: https://experimental-admin-004.institutogordonclark.pages.dev
+  Vary: Origin
+/index
+  Access-Control-Allow-Origin: https://experimental-admin-004.institutogordonclark.pages.dev
+  Vary: Origin
+/edition-radar.js
+  Access-Control-Allow-Origin: https://experimental-admin-004.institutogordonclark.pages.dev
+  Vary: Origin
+/data.js
+  Access-Control-Allow-Origin: https://experimental-admin-004.institutogordonclark.pages.dev
+  Vary: Origin
+/research-dossier.js
+  Access-Control-Allow-Origin: https://experimental-admin-004.institutogordonclark.pages.dev
+  Vary: Origin
+/local-corpus.js
+  Access-Control-Allow-Origin: https://experimental-admin-004.institutogordonclark.pages.dev
+  Vary: Origin
+/analytical-index.js
+  Access-Control-Allow-Origin: https://experimental-admin-004.institutogordonclark.pages.dev
+  Vary: Origin
+/manifest.json
+  Access-Control-Allow-Origin: https://experimental-admin-004.institutogordonclark.pages.dev
+  Vary: Origin
+/sw.js
+  Access-Control-Allow-Origin: https://experimental-admin-004.institutogordonclark.pages.dev
+  Vary: Origin
+/logo-classico.svg
+  Access-Control-Allow-Origin: https://experimental-admin-004.institutogordonclark.pages.dev
+  Vary: Origin
+/pix-institucional.svg
+  Access-Control-Allow-Origin: https://experimental-admin-004.institutogordonclark.pages.dev
+  Vary: Origin
