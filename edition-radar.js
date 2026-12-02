@@ -1,7 +1,7 @@
 /* Bibliographic edition records. Only evidence-backed entries; no inferred translations. */
 const GHC_EDITION_RADAR = {
   "schemaVersion": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "initial": "2026-12-01",
   "languages": [
     "en",
@@ -285,7 +285,10 @@ const GHC_EDITION_RADAR = {
       "format": "book",
       "source": "https://www.editoramonergismo.com.br/livro/tres-tipos-de-filosofia-religiosa",
       "sourceType": "publisher",
-      "recorded": "2026-12-01"
+      "recorded": "2026-12-01",
+      "notePT": "A Verbum informa ISBN 9788562478741 e 2013 no cabeçalho; a ficha de produto digital informa 2019. A relação entre datas e formatos requer conferência editorial; não atribuir 2019 automaticamente à edição impressa.",
+      "noteEN": "Verbum lists ISBN 9788562478741 and 2013 in its header; digital product details list 2019. The relationship between dates and formats requires editorial verification; do not automatically assign 2019 to the print edition.",
+      "additionalSource": "https://verbum.com/product/190196/tres-tipos-de-filosofia-religiosa"
     },
     {
       "id": "pt-view",
@@ -1221,6 +1224,38 @@ const GHC_EDITION_RADAR = {
       "notePT": "Índice de autores vincula tradução espanhola; original inglês publicado em março–abril de 1980. Autorização e cotejo integral pendentes.",
       "noteEN": "Author index links Spanish translation; English original March–April 1980. Authorization and full collation pending.",
       "additionalSource": "https://www.trinityfoundation.org/journal.php?id=12"
+    },
+    {
+      "id": "pt-incarnation-kindle-2026",
+      "work": "The Incarnation",
+      "language": "pt",
+      "title": "A encarnação",
+      "publisher": "Editora Monergismo",
+      "country": "BR",
+      "status": "published",
+      "format": "ebook",
+      "year": 2026,
+      "translator": "Francisco Batista de Araújo",
+      "reviewer": "Felipe Sabino de Araújo Neto",
+      "sourceType": "local-title-page",
+      "recorded": "2026-12-02",
+      "notePT": "1ª edição brasileira, Brasília, DF: Monergismo, 2026. Formato Kindle. Créditos documentados em página editorial do exemplar apresentado ao Instituto: editor Felipe Sabino de Araújo Neto; editor assistente Fabrício Tavares de Moraes; capa Thiago McHertt. ASIN, ISBN, data exata de lançamento e URL comercial direta não verificados. Não confundir com tradução digital anterior.",
+      "noteEN": "First Brazilian edition, Brasília, DF: Monergismo, 2026. Kindle format. Editorial credits documented in a copy presented to the Institute: editor Felipe Sabino de Araújo Neto; assistant editor Fabrício Tavares de Moraes; cover Thiago McHertt. ASIN, ISBN, exact release date and direct commercial URL unverified. Distinct from earlier digital translation."
+    },
+    {
+      "id": "pt-three-verbum",
+      "work": "Three Types of Religious Philosophy",
+      "language": "pt",
+      "title": "Três tipos de filosofia religiosa — edição digital Verbum",
+      "publisher": "Editora Monergismo",
+      "status": "published",
+      "format": "ebook",
+      "isbn": "9788562478741",
+      "source": "https://verbum.com/product/190196/tres-tipos-de-filosofia-religiosa",
+      "sourceType": "bookseller-catalogue",
+      "recorded": "2026-12-02",
+      "notePT": "Produto digital efetivamente listado. A ficha indica 182 páginas e 2019 nos detalhes, mas 2013 no cabeçalho; ISBN exibido pode corresponder à edição de origem. Ano da edição digital e ISBN próprio não determinados; não se trata de nova obra ou lançamento recente.",
+      "noteEN": "Digital product listed. Details give 182 pages and 2019, but header lists 2013; displayed ISBN may refer to source edition. Digital edition year and distinct ISBN unconfirmed; not a new work or recent release."
     }
   ],
   "history": [
@@ -1251,6 +1286,13 @@ const GHC_EDITION_RADAR = {
       "count": 15,
       "pt": "Pesquisa coreana, neerlandesa, italiana, indonésia e hispânica: edição coreana de 2006, traduções de artigos e três indícios em investigação. A antologia de 2011 evidencia recepção voltada também ao México; local de edição não comprovado. Japão: acervo em inglês no CiNii; alemão, francês e espanhol da Espanha: sem novas traduções comprovadas nesta rodada.",
       "en": "Korean, Dutch, Italian, Indonesian and Spanish research: 2006 Korean edition, article translations and three leads under investigation. The 2011 anthology evidences reception also oriented toward Mexico; publication location unverified. Japan: English holdings in CiNii; German, French and Spanish from Spain: no newly verified translations in this round."
+    },
+    {
+      "date": "2026-12-02",
+      "type": "audit",
+      "count": 2,
+      "pt": "Incorporadas a edição Kindle brasileira de A encarnação (2026), documentada por créditos do exemplar local, e a edição digital Verbum de Três tipos de filosofia religiosa, com ressalva da divergência 2013/2019. Nenhum lançamento nos últimos 30 dias confirmado por data exata. Referência secundária de Shawn Lazar enriquecida sem duplicação.",
+      "en": "Added the Brazilian Kindle edition of The Incarnation (2026), documented by local title-page credits, and the Verbum digital edition of Three Types of Religious Philosophy, noting the 2013/2019 discrepancy. No release within the last 30 days confirmed by exact date. Shawn Lazar secondary reference enriched without duplication."
     }
   ],
   "sources": [
@@ -1325,6 +1367,10 @@ const GHC_EDITION_RADAR = {
     [
       "JH1004 — catálogo coreano",
       "https://www.jh1004.com/malls.go?cgID=1010307&pCode=10103070050"
+    ],
+    [
+      "Verbum — Três tipos de filosofia religiosa",
+      "https://verbum.com/product/190196/tres-tipos-de-filosofia-religiosa"
     ]
   ]
 };
