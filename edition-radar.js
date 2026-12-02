@@ -15,7 +15,8 @@ const GHC_EDITION_RADAR = {
     "ja",
     "ru",
     "af",
-    "nl"
+    "nl",
+    "id"
   ],
   "records": [
     {
@@ -987,6 +988,239 @@ const GHC_EDITION_RADAR = {
       "recorded": "2026-12-01",
       "notePT": "Registro agrupado: capítulos 5 (apriorismo), 6 (behaviorismo) e 7 (dicotomia/tricotomia), acessíveis a partir do sumário. O cap. 7 indica a 2ª edição inglesa, Trinity Foundation, 1992, ISBN 0-940931-91-5 (não ISBN chinês). Sumário com 14 capítulos não comprova tradução integral. Autorização e país não verificados.",
       "noteEN": "Grouped record: chapters 5 (apriorism), 6 (behaviorism), 7 (dichotomy/trichotomy), linked from the contents. Ch. 7 cites English 2nd ed., Trinity Foundation, 1992, ISBN 0-940931-91-5 (not a Chinese ISBN). A 14-chapter contents list does not prove a complete translation. Authorization and country unverified."
+    },
+    {
+      "id": "ko-confession-2006",
+      "work": "What Do Presbyterians Believe?",
+      "language": "ko",
+      "title": "장로교인들은 무엇을 믿는가? — 웨스트민스터 신앙고백서 해설",
+      "publisher": "개혁주의신행협회",
+      "source": "https://www.jh1004.com/malls.go?cgID=1010307&pCode=10103070050",
+      "status": "published",
+      "format": "book",
+      "sourceType": "bookseller-catalogue",
+      "recorded": "2026-12-01",
+      "notePT": "Catálogo livreiro: 28 fev. 2006, 470 p., 33 capítulos e apêndice inglês-coreano; edição esgotada. Referências a 1990 e 2010 exigem cotejo separado.",
+      "noteEN": "Bookseller catalogue: Feb. 28, 2006, 470 pp., 33 chapters and English-Korean appendix; out of print. References to 1990 and 2010 require separate collation.",
+      "country": "KR",
+      "year": 2006,
+      "isbn": "9788986184518",
+      "translator": "나용화",
+      "additionalSource": "https://reformedkjy.tistory.com/3663?category=445444"
+    },
+    {
+      "id": "ko-confession-revised",
+      "work": "What Do Presbyterians Believe?",
+      "language": "ko",
+      "title": "장로교인들은 무엇을 믿는가 : 웨스트민스터 신앙 고백서 해설 (개정판)",
+      "publisher": "개혁주의출판사",
+      "source": "https://member.kpa21.or.kr/wp-content/uploads/sites/2/2017/04/%EC%9D%B4%EB%8B%AC%EC%9D%98%EC%8B%A0%EA%B0%8410%EC%9B%94.pdf#page=9",
+      "status": "investigating",
+      "format": "book",
+      "sourceType": "bibliographic-source",
+      "recorded": "2026-12-01",
+      "notePT": "Lista indexada da associação editorial registra edição revisada, 411 p.; PDF bloqueado (403) na consulta direta. Ano e página editorial pendentes.",
+      "noteEN": "Indexed publishers' association list records revised edition, 411 pp.; direct PDF access blocked (403). Year and title page pending.",
+      "country": "KR",
+      "isbn": "9791185602196",
+      "translator": "나용화"
+    },
+    {
+      "id": "nl-god-logic",
+      "work": "God and Logic",
+      "language": "nl",
+      "title": "God en de Logica",
+      "publisher": "Trinity Foundation",
+      "source": "https://www.trinityfoundation.org/journal.php?id=16",
+      "status": "partial",
+      "format": "article",
+      "sourceType": "publisher",
+      "recorded": "2026-12-01",
+      "notePT": "Tradução do artigo em PDF (14 p.) vinculada pela editora; original de nov.–dez. 1980. Não comprova edição neerlandesa do livro Logic. Data e tradutor não estabelecidos.",
+      "noteEN": "Publisher-linked translated article (14 pp.); English original Nov.–Dec. 1980. Does not establish a Dutch edition of Logic. Translation date and translator undetermined.",
+      "additionalSource": "https://www.trinityfoundation.org/PDF/God%20en%20de%20Logica.pdf"
+    },
+    {
+      "id": "nl-time-eternity",
+      "work": "Time and Eternity",
+      "language": "nl",
+      "title": "Tijd en Eeuwigheid",
+      "publisher": "Trinity Foundation",
+      "source": "https://www.trinityfoundation.org/journal.php?id=21",
+      "status": "partial",
+      "format": "article",
+      "sourceType": "publisher",
+      "recorded": "2026-12-01",
+      "notePT": "PDF neerlandês de 11 p.; original Trinity Review, set.–out. 1981. Data da tradução não estabelecida.",
+      "noteEN": "Dutch PDF, 11 pp.; English original Trinity Review, Sep.–Oct. 1981. Translation date undetermined.",
+      "additionalSource": "https://www.trinityfoundation.org/PDF/Tijd%20en%20Eeuwigheid%20-%20Time%20and%20Eternity.tf.pdf"
+    },
+    {
+      "id": "nl-ordination",
+      "work": "The Ordination of Women",
+      "language": "nl",
+      "title": "De Ambtswijding van Vrouwen",
+      "publisher": "Trinity Foundation",
+      "source": "https://www.trinityfoundation.org/journal.php?id=17",
+      "status": "partial",
+      "format": "article",
+      "sourceType": "publisher",
+      "recorded": "2026-12-01",
+      "notePT": "PDF de 15 p. inclui introdução e indica The Pastoral Epistles (1998), apêndice A, p. 179–193. Não comprova tradução integral do livro.",
+      "noteEN": "15-page PDF includes introduction and cites The Pastoral Epistles (1998), appendix A, pp. 179–193. Does not establish a complete book translation.",
+      "additionalSource": "https://www.trinityfoundation.org/PDF/De%20Ambtswijding%20van%20Vrouwen%20-%20Ordination%20of%20Women.tf.pdf"
+    },
+    {
+      "id": "nl-saving-faith-lead",
+      "work": "Saving Faith",
+      "language": "nl",
+      "title": "Saving Faith — indicação de tradução neerlandesa",
+      "publisher": "Trinity Foundation",
+      "source": "https://www.trinityfoundation.org/journal.php?id=10",
+      "status": "investigating",
+      "format": "article",
+      "sourceType": "publisher",
+      "recorded": "2026-12-01",
+      "notePT": "A página indica Dutch, mas o PDF vinculado apresenta o original inglês na primeira página. Não contar como tradução confirmada.",
+      "noteEN": "Page labels link Dutch, but linked PDF has English original on first page. Do not count as confirmed translation.",
+      "additionalSource": "https://www.trinityfoundation.org/PDF/9a%20SavingFaith%20Dutch.pdf"
+    },
+    {
+      "id": "it-christian-law",
+      "work": "The Christian and the Law",
+      "language": "it",
+      "title": "Il Cristiano e la Legge",
+      "publisher": "Trinity Foundation",
+      "source": "https://www.trinityfoundation.org/archive.php?s=2",
+      "status": "partial",
+      "format": "article",
+      "sourceType": "publisher",
+      "recorded": "2026-12-01",
+      "notePT": "PDF italiano de 3 p., publicado no site editorial; original de março de 1979. Data da tradução não estabelecida.",
+      "noteEN": "Italian PDF, 3 pp., publisher-hosted; English original March 1979. Translation date undetermined.",
+      "additionalSource": "https://www.trinityfoundation.org/PDF/Review%201%20Il%20Cristiano%20e%20la%20Legge%20-%20The%20Christian%20and%20the%20Law%20-%20Italian.pdf"
+    },
+    {
+      "id": "it-ethics-abortion-lead",
+      "work": "The Ethics of Abortion",
+      "language": "it",
+      "title": "The Ethics of Abortion — indicação de tradução italiana",
+      "publisher": "Trinity Foundation",
+      "source": "https://www.trinityfoundation.org/archive.php?s=1",
+      "status": "investigating",
+      "format": "article",
+      "sourceType": "publisher",
+      "recorded": "2026-12-01",
+      "notePT": "Índice editorial indica tradução italiana; arquivo não cotejado. Título exibido é descritivo e não título editorial italiano.",
+      "noteEN": "Publisher index indicates Italian translation; file not collated. Display title is descriptive, not Italian publication title."
+    },
+    {
+      "id": "id-cosmological",
+      "work": "The Cosmological Argument",
+      "language": "id",
+      "title": "Argumen Kosmologis",
+      "publisher": "Trinity Foundation",
+      "source": "https://www.trinityfoundation.org/archive.php?s=2",
+      "status": "partial",
+      "format": "article",
+      "sourceType": "publisher",
+      "recorded": "2026-12-01",
+      "notePT": "PDF indonésio de 4 p. vinculado pela editora; original de setembro de 1979. Data de tradução não estabelecida.",
+      "noteEN": "Indonesian PDF, 4 pp., publisher-linked; English original September 1979. Translation date undetermined.",
+      "additionalSource": "https://www.trinityfoundation.org/PDF/s%20Critique%20of%20Cosmological%20Argument-Indonesian.pdf"
+    },
+    {
+      "id": "es-god-logic",
+      "work": "God and Logic",
+      "language": "es",
+      "title": "Dios y la Lógica",
+      "publisher": "Reformado reformándome / antologia compilada por Gustavo García",
+      "source": "https://reformadoreformandome.wordpress.com/2011/12/29/1272/",
+      "status": "partial",
+      "format": "article",
+      "sourceType": "bibliographic-source",
+      "recorded": "2026-12-01",
+      "notePT": "Antologia v. 1.0, 29 dez. 2011, p. 39; prólogo de Alexander Rodríguez identifica projeto de tradução. Prólogo da coletânea menciona o México; local editorial e autorização não verificados.",
+      "noteEN": "Anthology v. 1.0, Dec. 29, 2011, p. 39; Alexander Rodríguez's preface identifies translation project. Anthology preface mentions Mexico; publication location and authorization unverified.",
+      "year": 2011,
+      "additionalSource": "https://aprenderly.com/doc/3289688/the-trinity-review---reformado-reform%C3%A1ndome"
+    },
+    {
+      "id": "es-time-eternity",
+      "work": "Time and Eternity",
+      "language": "es",
+      "title": "Tiempo y Eternidad",
+      "publisher": "Traducciones al español de Vincent Cheung – Gordon Clark & otros",
+      "source": "https://cheungyclarkenespanol.wordpress.com/category/tiempo-y-eternidad/",
+      "status": "partial",
+      "format": "article",
+      "sourceType": "bibliographic-source",
+      "recorded": "2026-12-01",
+      "notePT": "Postagem de 2 maio 2014 identifica autor e tradutor. Antologia de 2011 contém texto homônimo (p. 81); não presumir mesma tradução. Autorização pendente.",
+      "noteEN": "May 2, 2014 posting identifies author and translator. 2011 anthology contains same-titled text (p. 81); do not presume identical translation. Authorization unverified.",
+      "year": 2014,
+      "translator": "Raul Loyola Román",
+      "additionalSource": "https://www.trinityfoundation.org/journal.php?id=21"
+    },
+    {
+      "id": "es-christian-law",
+      "work": "The Christian and the Law",
+      "language": "es",
+      "title": "El Cristiano y la Ley",
+      "publisher": "Contra Mundum / antologia de Gustavo García",
+      "source": "https://contra-mundum.org/autores-c.htm",
+      "status": "partial",
+      "format": "article",
+      "sourceType": "bibliographic-source",
+      "recorded": "2026-12-01",
+      "notePT": "Índice de Contra Mundum atribui o texto a Clark; antologia v. 1.0 (2011), p. 94. Registro agrupado de circulação, sem presumir traduções distintas, integralidade ou autorização.",
+      "noteEN": "Contra Mundum index attributes text to Clark; anthology v. 1.0 (2011), p. 94. Grouped circulation record; distinct translations, completeness and authorization not presumed.",
+      "additionalSource": "https://reformadoreformandome.wordpress.com/2011/12/29/1272/"
+    },
+    {
+      "id": "es-protestant-worldview",
+      "work": "A Protestant World-View",
+      "language": "es",
+      "title": "Una Cosmovisión Protestante",
+      "publisher": "Contra Mundum / antologia de Gustavo García",
+      "source": "https://contra-mundum.org/autores-c.htm",
+      "status": "partial",
+      "format": "article",
+      "sourceType": "bibliographic-source",
+      "recorded": "2026-12-01",
+      "notePT": "Índice de Contra Mundum atribui o texto a Clark; antologia v. 1.0 (2011), p. 98. Registro agrupado de circulação, sem presumir traduções distintas, integralidade ou autorização.",
+      "noteEN": "Contra Mundum index attributes text to Clark; anthology v. 1.0 (2011), p. 98. Grouped circulation record; distinct translations, completeness and authorization not presumed.",
+      "additionalSource": "https://reformadoreformandome.wordpress.com/2011/12/29/1272/"
+    },
+    {
+      "id": "es-mindless-men",
+      "work": "Mindless Men: Behaviorism and Christianity",
+      "language": "es",
+      "title": "Hombres sin Mente: El Conductismo y el Cristianismo",
+      "publisher": "Contra Mundum / antologia de Gustavo García",
+      "source": "https://contra-mundum.org/autores-c.htm",
+      "status": "partial",
+      "format": "article",
+      "sourceType": "bibliographic-source",
+      "recorded": "2026-12-01",
+      "notePT": "Índice de Contra Mundum atribui o texto a Clark; antologia v. 1.0 (2011), p. 61. Registro agrupado de circulação, sem presumir traduções distintas, integralidade ou autorização.",
+      "noteEN": "Contra Mundum index attributes text to Clark; anthology v. 1.0 (2011), p. 61. Grouped circulation record; distinct translations, completeness and authorization not presumed.",
+      "additionalSource": "https://reformadoreformandome.wordpress.com/2011/12/29/1272/"
+    },
+    {
+      "id": "es-dispensationalism",
+      "work": "Dispensationalism",
+      "language": "es",
+      "title": "Dispensacionalismo",
+      "publisher": "Contra Mundum",
+      "source": "https://contra-mundum.org/autores-c.htm",
+      "status": "partial",
+      "format": "article",
+      "sourceType": "bibliographic-source",
+      "recorded": "2026-12-01",
+      "notePT": "Índice de autores vincula tradução espanhola; original inglês publicado em março–abril de 1980. Autorização e cotejo integral pendentes.",
+      "noteEN": "Author index links Spanish translation; English original March–April 1980. Authorization and full collation pending.",
+      "additionalSource": "https://www.trinityfoundation.org/journal.php?id=12"
     }
   ],
   "history": [
@@ -1010,6 +1244,13 @@ const GHC_EDITION_RADAR = {
       "count": 6,
       "pt": "Pesquisa hispânica e chinesa: quatro registros de tradução parcial (três em espanhol e um agrupado em chinês) e dois indícios espanhóis em investigação; nenhum novo lançamento editorial oficial comprovado.",
       "en": "Spanish and Chinese research: four partial translation records (three Spanish and one grouped Chinese) and two Spanish leads under investigation; no new official publisher release established."
+    },
+    {
+      "date": "2026-12-01",
+      "type": "audit",
+      "count": 15,
+      "pt": "Pesquisa coreana, neerlandesa, italiana, indonésia e hispânica: edição coreana de 2006, traduções de artigos e três indícios em investigação. A antologia de 2011 evidencia recepção voltada também ao México; local de edição não comprovado. Japão: acervo em inglês no CiNii; alemão, francês e espanhol da Espanha: sem novas traduções comprovadas nesta rodada.",
+      "en": "Korean, Dutch, Italian, Indonesian and Spanish research: 2006 Korean edition, article translations and three leads under investigation. The 2011 anthology evidences reception also oriented toward Mexico; publication location unverified. Japan: English holdings in CiNii; German, French and Spanish from Spain: no newly verified translations in this round."
     }
   ],
   "sources": [
@@ -1064,6 +1305,26 @@ const GHC_EDITION_RADAR = {
     [
       "基督教教育网",
       "https://jidujiaojiaoyu.org/"
+    ],
+    [
+      "Trinity Review — multilingual archive",
+      "https://www.trinityfoundation.org/archive.php?s=1"
+    ],
+    [
+      "CiNii Books — Clark",
+      "https://ci.nii.ac.jp/author/DA06276296"
+    ],
+    [
+      "Reformado reformándome — antología de 2011",
+      "https://reformadoreformandome.wordpress.com/2011/12/29/1272/"
+    ],
+    [
+      "Contra Mundum — índice de autores",
+      "https://contra-mundum.org/autores-c.htm"
+    ],
+    [
+      "JH1004 — catálogo coreano",
+      "https://www.jh1004.com/malls.go?cgID=1010307&pCode=10103070050"
     ]
   ]
 };
