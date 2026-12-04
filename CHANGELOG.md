@@ -1,5 +1,9 @@
 # Histórico técnico de versões
 
+## Dossiê 12 — 2026-12-04
+- Integração preliminar Nestório–Clark no índice de interlocutores, busca e cache PWA.
+- Bibliografia de trabalho; cotejo documental, tradução integral e testes de navegador pendentes.
+
 ## 7.4.1 — 2026-11-27
 - Rodapé institucional bilíngue; versão retirada da interface pública.
 - Cache PWA atualizado.
