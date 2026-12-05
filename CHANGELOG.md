@@ -1,5 +1,11 @@
 # Histórico técnico de versões
 
+## Dossiê 12 — revisão de 2026-12-05
+- Remissões temáticas a Agostinho, Aquino e Van Til; fontes iniciais e de enquadramento; harmonização das cinco fases.
+- Rotas permanentes para seções, fichas e análises; traduções EN das sínteses, fichas, sinopse e anátemas.
+- Onze registros bibliográficos normalizados e cinco novos eixos de pesquisa, com níveis de acesso explícitos; sem alegação de leitura integral.
+- Cache PWA atualizado. Testes reais de navegador, links externos e cotejo integral das fontes ainda pendentes.
+
 ## Dossiê 12 — 2026-12-04
 - Integração preliminar Nestório–Clark no índice de interlocutores, busca e cache PWA.
 - Bibliografia de trabalho; cotejo documental, tradução integral e testes de navegador pendentes.
