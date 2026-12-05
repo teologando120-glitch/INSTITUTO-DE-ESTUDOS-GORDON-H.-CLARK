@@ -1,7 +1,7 @@
 /* Bibliographic edition records. Only evidence-backed entries; no inferred translations. */
 const GHC_EDITION_RADAR = {
   "schemaVersion": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "initial": "2026-12-01",
   "languages": [
     "en",
@@ -1256,6 +1256,56 @@ const GHC_EDITION_RADAR = {
       "recorded": "2026-12-02",
       "notePT": "Produto digital efetivamente listado. A ficha indica 182 páginas e 2019 nos detalhes, mas 2013 no cabeçalho; ISBN exibido pode corresponder à edição de origem. Ano da edição digital e ISBN próprio não determinados; não se trata de nova obra ou lançamento recente.",
       "noteEN": "Digital product listed. Details give 182 pages and 2019, but header lists 2013; displayed ISBN may refer to source edition. Digital edition year and distinct ISBN unconfirmed; not a new work or recent release."
+    },
+    {
+      "id": "en-christian-view-eerdmans-1952",
+      "work": "A Christian View of Men and Things",
+      "language": "en",
+      "title": "A Christian view of men and things: the Payton lectures delivered in condensed form at the Fuller Theological Seminary, Pasadena, 1951",
+      "publisher": "W. B. Eerdmans Pub. Co.",
+      "country": "US",
+      "status": "published",
+      "format": "book",
+      "year": 1952,
+      "source": "https://openlibrary.org/books/OL6114850M/A_Christian_view_of_men_and_things",
+      "sourceType": "library-catalogue",
+      "recorded": "2026-12-04",
+      "notePT": "Primeira edição, 325 p.; LCCN 52012821. Registro bibliográfico; acesso integral e estoque não presumidos.",
+      "noteEN": "First edition, 325 pp.; LCCN 52012821. Bibliographic record; full access and stock not assumed."
+    },
+    {
+      "id": "en-christian-view-baker-1981",
+      "work": "A Christian View of Men and Things",
+      "language": "en",
+      "title": "A Christian view of men and things: an introduction to philosophy",
+      "publisher": "Baker Book House",
+      "country": "US",
+      "status": "published",
+      "format": "paperback",
+      "year": 1981,
+      "isbn": "9780801024665",
+      "source": "https://ci.nii.ac.jp/ncid/BB2749082X",
+      "sourceType": "library-catalogue",
+      "recorded": "2026-12-04",
+      "notePT": "Reimpressão de 1952, 325 p., série Twin Brooks; corroborada pela Open Library OL7845591M. Registro bibliográfico; acesso integral e estoque não presumidos.",
+      "noteEN": "Reprint of 1952 edition, 325 pp., Twin Brooks series; corroborated by Open Library OL7845591M. Bibliographic record; full access and stock not assumed."
+    },
+    {
+      "id": "en-language-theology-pr-1980",
+      "work": "Language and Theology",
+      "language": "en",
+      "title": "Language and theology",
+      "publisher": "Presbyterian and Reformed Pub. Co.",
+      "country": "US",
+      "status": "published",
+      "format": "paperback",
+      "year": 1980,
+      "isbn": "9780875521411",
+      "source": "https://ci.nii.ac.jp/ncid/BA58763544",
+      "sourceType": "library-catalogue",
+      "recorded": "2026-12-04",
+      "notePT": "Trinity paper no. 1, vi, 152 p.; copyright 1979, publicação 1980 segundo CiNii. Registro bibliográfico; acesso integral e estoque não presumidos.",
+      "noteEN": "Trinity paper no. 1, vi, 152 pp.; copyright 1979, publication 1980 per CiNii. Bibliographic record; full access and stock not assumed."
     }
   ],
   "history": [
@@ -1293,6 +1343,13 @@ const GHC_EDITION_RADAR = {
       "count": 2,
       "pt": "Incorporadas a edição Kindle brasileira de A encarnação (2026), documentada por créditos do exemplar local, e a edição digital Verbum de Três tipos de filosofia religiosa, com ressalva da divergência 2013/2019. Nenhum lançamento nos últimos 30 dias confirmado por data exata. Referência secundária de Shawn Lazar enriquecida sem duplicação.",
       "en": "Added the Brazilian Kindle edition of The Incarnation (2026), documented by local title-page credits, and the Verbum digital edition of Three Types of Religious Philosophy, noting the 2013/2019 discrepancy. No release within the last 30 days confirmed by exact date. Shawn Lazar secondary reference enriched without duplication."
+    },
+    {
+      "date": "2026-12-04",
+      "type": "audit",
+      "count": 3,
+      "pt": "Três edições históricas inglesas individualizadas por catálogos bibliográficos Open Library e CiNii; não são novas obras.",
+      "en": "Three historical English editions identified through Open Library and CiNii bibliographic catalogues; not new works."
     }
   ],
   "sources": [
