@@ -1,5 +1,9 @@
 # Histórico técnico de versões
 
+## Biografia — revisão de 2026-12-05
+- Cotejo de Douma, versão digital portuguesa, p. 33, 60–62 e apêndice B, p. 272: docência na Penn desde 1924, seminário simultâneo em 1930–1936 e novamente em 1944, início em Wheaton em 1936 e renúncia formal à Penn em 1937.
+- Narrativa, cronologia, diagrama docente e página biográfica pública harmonizados; referências BIO34–35 distinguem leitura da biografia e documentação primária indireta. Cache PWA atualizado.
+
 ## Dossiê 12 — 2026-12-04
 - Integração preliminar Nestório–Clark no índice de interlocutores, busca e cache PWA.
 - Bibliografia de trabalho; cotejo documental, tradução integral e testes de navegador pendentes.
