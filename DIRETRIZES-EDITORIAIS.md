@@ -59,7 +59,7 @@ A versão portuguesa e a inglesa devem ter equivalência substantiva. Preservar 
 
 | Ordem | Área | Estado em 05/12/2026 |
 |---|---|---|
-| 1 | Dossiês e interlocuções | Em execução por lotes: estudo Clark–Madureira (revisão anterior); 12 sínteses analíticas Clark–Nestório (primeiro lote do programa formal). |
+| 1 | Dossiês e interlocuções | Em execução por lotes: Clark–Madureira (revisão anterior); 12 sínteses Clark–Nestório (lote I); 11 eixos e 8 registros de genealogia Clark–Van Til (lote II). |
 | 2 | Enciclopédia | Pendente de revisão sistemática. |
 | 3 | Glossário | Pendente de revisão sistemática. |
 | 4 | Sofia | Pendente de revisão sistemática. |
@@ -75,3 +75,12 @@ A versão portuguesa e a inglesa devem ter equivalência substantiva. Preservar 
 - Validação: compilação JavaScript e geração HTML nos dois idiomas; preservação da sequência de 250 atributos href e 45 atributos id em cada versão.
 - Escopo: revisão editorial; não representa novo cotejo integral das fontes primárias nem validação de disponibilidade de cada URL externa.
 - Próximo lote recomendado: interlocução Clark–Van Til, seguido dos demais dossiês conforme a complexidade documental.
+
+### Registro do segundo lote
+
+- Arquivo: index.html, exclusivamente os eixos filosófico-teológicos e a genealogia intelectual do Dossiê 11.
+- Revisão: 19 unidades bilíngues, organizadas em 43 parágrafos por idioma.
+- Commit: 7c143b49fcb5e97cf1b535b5f366273205cd529a; cache 7.6.53.
+- Validação: sintaxe dos scripts internos, geração das duas seções em ambos os idiomas, preservação de 45 atributos href e 8 atributos id na renderização testada; metadados, referências e termos relacionados inalterados.
+- Limites: não houve novo cotejo de fontes primárias, teste integral do navegador ou confirmação do deploy público.
+- Próximo lote recomendado: dossiê Clark–Platão.
