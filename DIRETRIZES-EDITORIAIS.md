@@ -145,3 +145,10 @@ A versão portuguesa e a inglesa devem ter equivalência substantiva. Preservar 
 - A Enciclopédia distingue a formulação de Clark das perguntas do Instituto; em Lógica, o critério da validade dedutiva está explícito. No Glossário, a introdução já não identifica as definições de Douma pela sua posição variável na lista. Na Biografia, distinguem-se a cronologia factual e a periodização interpretativa. Na Biblioteca e no Arquivo, um registro bibliográfico não equivale à consulta do documento.
 - Validação prévia: compilação JavaScript; comparação do HTML gerado em 60 combinações de seção/idioma; preservação de links, identificadores, classes e ações. A comparação do repositório preservou 13 estudos enciclopédicos, 191 verbetes, 242 registros do catálogo, 93 entradas do radar, 24 registros do arquivo Clark–Van Til, 35 referências biográficas e 23 registros da periodização. Os dados dos dossiês, a cronologia, as fontes e as rotas ficaram inalterados.
 - Distribuição: atualização do cache para 7.6.60. A revisão é editorial; não constitui cotejo dos 191 verbetes, validação individual de todos os endereços externos ou atualização factual de credenciais.
+
+### Capítulo-modelo 1 — Clark–Tomás de Aquino (06/12/2026)
+
+- Capítulo bilíngue: “Do movimento ao primeiro motor”, no Dossiê 05, com ligação direta em `#debates/05/aq-primeira-via`.
+- Estrutura: exposição da fonte primária com tradução breve, reconstrução das premissas, contramodelo à inferência abreviada, objeções de Clark, resposta apoiada em Tomás e juízo editorial delimitado.
+- Fontes primárias: `Summa theologiae` I, qq. 2, 3, 13, 32 e 46; `Summa contra Gentiles` I, c. 13; Clark, “Aquinas” (1964) e “The Cosmological Argument” (1979). A reconstrução não se atribui aos autores e o cotejo não abrange as outras quatro vias.
+- Preservação: acréscimo ao Dossiê 05, sem substituir os eixos, o corpus, as fontes ou as remissões anteriores. Cache 7.6.61.
