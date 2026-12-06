@@ -1,7 +1,7 @@
 /* Bibliographic edition records. Only evidence-backed entries; no inferred translations. */
 const GHC_EDITION_RADAR = {
   "schemaVersion": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "initial": "2026-12-01",
   "languages": [
     "en",
@@ -1306,6 +1306,118 @@ const GHC_EDITION_RADAR = {
       "recorded": "2026-12-04",
       "notePT": "Trinity paper no. 1, vi, 152 p.; copyright 1979, publicação 1980 segundo CiNii. Registro bibliográfico; acesso integral e estoque não presumidos.",
       "noteEN": "Trinity paper no. 1, vi, 152 pp.; copyright 1979, publication 1980 per CiNii. Bibliographic record; full access and stock not assumed."
+    },
+    {
+      "id": "en-religion-reason-pr-1961",
+      "work": "Religion, Reason and Revelation",
+      "language": "en",
+      "title": "Religion, reason, and revelation",
+      "publisher": "Presbyterian and Reformed Pub. Co.",
+      "country": "US",
+      "status": "published",
+      "format": "book",
+      "year": 1961,
+      "source": "https://ci.nii.ac.jp/author/DA06276296",
+      "sourceType": "library-catalogue",
+      "recorded": "2026-12-05",
+      "notePT": "Edição histórica identificada no CiNii Books; acesso integral e estoque não presumidos.",
+      "noteEN": "Historical edition identified in CiNii Books; full access and stock not assumed."
+    },
+    {
+      "id": "en-religion-reason-craig-1978",
+      "work": "Religion, Reason and Revelation",
+      "language": "en",
+      "title": "Religion, reason, and revelation",
+      "publisher": "Craig Press",
+      "country": "US",
+      "status": "published",
+      "format": "book",
+      "year": 1978,
+      "source": "https://ci.nii.ac.jp/author/DA06276296",
+      "sourceType": "library-catalogue",
+      "recorded": "2026-12-05",
+      "notePT": "Edição histórica identificada no CiNii Books; acesso integral e estoque não presumidos.",
+      "noteEN": "Historical edition identified in CiNii Books; full access and stock not assumed."
+    },
+    {
+      "id": "en-science-craig-1964",
+      "work": "The Philosophy of Science and Belief in God",
+      "language": "en",
+      "title": "The philosophy of science and belief in God",
+      "publisher": "Craig Press",
+      "country": "US",
+      "status": "published",
+      "format": "book",
+      "year": 1964,
+      "source": "https://ci.nii.ac.jp/author/DA06276296",
+      "sourceType": "library-catalogue",
+      "recorded": "2026-12-05",
+      "notePT": "Edição histórica identificada no CiNii Books; acesso integral e estoque não presumidos.",
+      "noteEN": "Historical edition identified in CiNii Books; full access and stock not assumed."
+    },
+    {
+      "id": "en-barth-pr-1963",
+      "work": "Karl Barth’s Theological Method",
+      "language": "en",
+      "title": "Karl Barth's theological method",
+      "publisher": "Presbyterian and Reformed Publishing Company",
+      "country": "US",
+      "status": "published",
+      "format": "book",
+      "year": 1963,
+      "source": "https://ci.nii.ac.jp/author/DA06276296",
+      "sourceType": "library-catalogue",
+      "recorded": "2026-12-05",
+      "notePT": "Edição histórica identificada no CiNii Books; acesso integral e estoque não presumidos.",
+      "noteEN": "Historical edition identified in CiNii Books; full access and stock not assumed."
+    },
+    {
+      "id": "en-dewey-pr-1960",
+      "work": "Dewey",
+      "language": "en",
+      "title": "Dewey",
+      "publisher": "Presbyterian and Reformed Pub. Co.",
+      "country": "US",
+      "status": "published",
+      "format": "book",
+      "year": 1960,
+      "source": "https://ci.nii.ac.jp/author/DA06276296",
+      "sourceType": "library-catalogue",
+      "recorded": "2026-12-05",
+      "notePT": "Edição histórica identificada no CiNii Books; acesso integral e estoque não presumidos.",
+      "noteEN": "Historical edition identified in CiNii Books; full access and stock not assumed."
+    },
+    {
+      "id": "en-thales-mifflin-1957",
+      "work": "Thales to Dewey",
+      "language": "en",
+      "title": "Thales to Dewey : a history of philosophy",
+      "publisher": "Houghton Mifflin",
+      "country": "US",
+      "status": "published",
+      "format": "book",
+      "year": 1957,
+      "source": "https://ci.nii.ac.jp/author/DA06276296",
+      "sourceType": "library-catalogue",
+      "recorded": "2026-12-05",
+      "notePT": "Edição histórica identificada no CiNii Books; acesso integral e estoque não presumidos.",
+      "noteEN": "Historical edition identified in CiNii Books; full access and stock not assumed."
+    },
+    {
+      "id": "en-presbyterians-pr-1956",
+      "work": "What Do Presbyterians Believe?",
+      "language": "en",
+      "title": "What presbyterians believe : an exposition of the Westminster confession",
+      "publisher": "Presbyterian and Reformed Publishing Co.",
+      "country": "US",
+      "status": "published",
+      "format": "book",
+      "year": 1956,
+      "source": "https://ci.nii.ac.jp/author/DA06276296",
+      "sourceType": "library-catalogue",
+      "recorded": "2026-12-05",
+      "notePT": "Edição histórica identificada no CiNii Books; acesso integral e estoque não presumidos.",
+      "noteEN": "Historical edition identified in CiNii Books; full access and stock not assumed."
     }
   ],
   "history": [
@@ -1350,6 +1462,13 @@ const GHC_EDITION_RADAR = {
       "count": 3,
       "pt": "Três edições históricas inglesas individualizadas por catálogos bibliográficos Open Library e CiNii; não são novas obras.",
       "en": "Three historical English editions identified through Open Library and CiNii bibliographic catalogues; not new works."
+    },
+    {
+      "date": "2026-12-05",
+      "type": "audit",
+      "count": 7,
+      "pt": "Sete edições históricas inglesas individualizadas no CiNii Books; não são obras novas.",
+      "en": "Seven historical English editions identified in CiNii Books; not new works."
     }
   ],
   "sources": [
