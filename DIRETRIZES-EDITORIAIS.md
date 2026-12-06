@@ -59,7 +59,7 @@ A versão portuguesa e a inglesa devem ter equivalência substantiva. Preservar 
 
 | Ordem | Área | Estado em 05/12/2026 |
 |---|---|---|
-| 1 | Dossiês e interlocuções | Em execução por lotes: Clark–Madureira (revisão anterior); 12 sínteses Clark–Nestório (lote I); 11 eixos e 8 registros de genealogia Clark–Van Til (lote II); 13 eixos e 8 fichas de recepção Clark–Platão (lote III). |
+| 1 | Dossiês e interlocuções | Em execução por lotes: Clark–Madureira (revisão anterior); 12 sínteses Clark–Nestório (lote I); 11 eixos e 8 registros de genealogia Clark–Van Til (lote II); 13 eixos e 8 fichas de recepção Clark–Platão (lote III); 12 eixos e 5 registros de recepção Clark–Aristóteles (lote IV). |
 | 2 | Enciclopédia | Pendente de revisão sistemática. |
 | 3 | Glossário | Pendente de revisão sistemática. |
 | 4 | Sofia | Pendente de revisão sistemática. |
@@ -102,3 +102,12 @@ A versão portuguesa e a inglesa devem ter equivalência substantiva. Preservar 
 - Validação: compilação dos scripts internos e geração do dossiê nos dois idiomas com as dependências reais do repositório; sequência de 169 links e 2 identificadores por versão preservada, assim como metadados, referências e verbetes associados.
 - Limites: revisão editorial do corpus existente, sem nova conferência integral das fontes, teste visual em navegador ou confirmação do deploy público.
 - Próximo lote recomendado: Clark–Aristóteles.
+
+### Registro do quarto lote
+
+- Arquivo: index.html, eixos de investigação e registros de recepção acadêmica do Dossiê 02.
+- Revisão: 17 unidades bilíngues (12 eixos e 5 registros), com distinção entre exposição histórica, defesa lógica, crítica epistemológica, recepção mediada e hipóteses de desenvolvimento intelectual.
+- Commit: 65229126b489e0ff44dd6f2a619be9f0659aec10; cache 7.6.56 (dffd375d5d3f07ffb081dd5d99627e5ee29a117e).
+- Validação: compilação dos scripts internos; comparação com a versão anterior confirmou que somente os campos de prosa do lote foram modificados, preservando 41 registros primários e pistas, 27 localizações arquivísticas, 11 trilhas documentais, títulos, referências, estatutos de evidência e remissões. Renderização isolada da função em português e inglês, com auxiliares simulados, preservou 96 atributos href e 1 atributos id por idioma.
+- Limites: não houve novo cotejo integral das fontes, validação de links externos, teste visual em navegador real ou confirmação da implantação pública. O teste isolado não substitui a integração completa do site.
+- Próximo lote recomendado: Clark–Plotino.
