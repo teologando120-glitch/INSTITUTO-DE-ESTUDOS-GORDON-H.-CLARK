@@ -59,7 +59,7 @@ A versão portuguesa e a inglesa devem ter equivalência substantiva. Preservar 
 
 | Ordem | Área | Estado em 05/12/2026 |
 |---|---|---|
-| 1 | Dossiês e interlocuções | Em execução por lotes: Clark–Madureira (revisão anterior); 12 sínteses Clark–Nestório (lote I); 11 eixos e 8 registros de genealogia Clark–Van Til (lote II); 13 eixos e 8 fichas de recepção Clark–Platão (lote III); 12 eixos e 5 registros de recepção Clark–Aristóteles (lote IV); 12 eixos e 8 registros de recepção Clark–Plotino (lote V). |
+| 1 | Dossiês e interlocuções | Em execução por lotes: Clark–Madureira (revisão anterior); 12 sínteses Clark–Nestório (lote I); 11 eixos e 8 registros de genealogia Clark–Van Til (lote II); 13 eixos e 8 fichas de recepção Clark–Platão (lote III); 12 eixos e 5 registros de recepção Clark–Aristóteles (lote IV); 12 eixos e 8 registros de recepção Clark–Plotino (lote V); 4 eixos, 14 notas documentais e 4 passagens de Clark–Tomás de Aquino (lote VI). |
 | 2 | Enciclopédia | Pendente de revisão sistemática. |
 | 3 | Glossário | Pendente de revisão sistemática. |
 | 4 | Sofia | Pendente de revisão sistemática. |
@@ -120,3 +120,12 @@ A versão portuguesa e a inglesa devem ter equivalência substantiva. Preservar 
 - Validação: compilação dos scripts internos e do service worker; comparação com a versão anterior confirmou alteração exclusiva dos campos de prosa do lote e preservação dos 23 registros primários e pistas, 2 localizações arquivísticas, 11 trilhas documentais, títulos, referências, estatutos de evidência e remissões. Renderização isolada em português e inglês, com léxico do repositório e auxiliares de tradução e apresentação simplificados, preservou 85 atributos href (23 remissões ao glossário) e 1 atributo id por idioma.
 - Limites: revisão editorial do corpus existente; não houve novo cotejo integral das fontes, verificação de links externos, teste visual em navegador real ou confirmação da implantação pública. O teste isolado não substitui a integração completa do site.
 - Próximo lote recomendado: Clark–Tomás de Aquino.
+
+### Registro do sexto lote
+
+- Arquivo: index.html, Dossiê 05 (Clark–Tomás de Aquino), exclusivamente prosa dos eixos, notas do corpus e passagens introdutórias e documentais.
+- Revisão: 22 unidades bilíngues (4 eixos, 14 notas do corpus e 4 passagens). Distinção entre abstração e justificação epistemológica, validade da primeira via e identificação do primeiro motor com Deus, predicação analógica e equivocidade, revelação divina e demonstração cosmológica. Preservação da atribuição das objeções a Clark e das referências à Suma Teológica.
+- Commit: ca645874cf41d9d907277e41ae4e0e1d37a44f24; cache 7.6.58 (886d0cf6678de5bf458a55a052e3f82b54874144).
+- Validação: compilação dos scripts internos e do service worker; comparação com a versão anterior confirmou alteração restrita às duas declarações de dados e à prosa da função do Dossiê 05, preservando títulos, metadados, fontes e remissões. Renderização isolada com léxico do repositório e auxiliares de apresentação simplificados confirmou preservação de 38 atributos href (12 remissões ao glossário) e 1 atributo id por idioma.
+- Limites: revisão editorial do corpus existente, sem novo cotejo integral das fontes, verificação de links externos, inspeção visual em navegador real ou confirmação de implantação pública. Não implica demonstração ou refutação conclusiva das teses em disputa.
+- Próximo passo recomendado: revisar os registros de interlocução ainda em desenvolvimento e, em seguida, iniciar a revisão sistemática da Enciclopédia. Distinguir verbetes e sínteses existentes de dossiês ainda não desenvolvidos.
