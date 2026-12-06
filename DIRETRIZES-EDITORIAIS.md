@@ -59,7 +59,7 @@ A versão portuguesa e a inglesa devem ter equivalência substantiva. Preservar 
 
 | Ordem | Área | Estado em 05/12/2026 |
 |---|---|---|
-| 1 | Dossiês e interlocuções | Em execução por lotes: Clark–Madureira (revisão anterior); 12 sínteses Clark–Nestório (lote I); 11 eixos e 8 registros de genealogia Clark–Van Til (lote II); 13 eixos e 8 fichas de recepção Clark–Platão (lote III); 12 eixos e 5 registros de recepção Clark–Aristóteles (lote IV). |
+| 1 | Dossiês e interlocuções | Em execução por lotes: Clark–Madureira (revisão anterior); 12 sínteses Clark–Nestório (lote I); 11 eixos e 8 registros de genealogia Clark–Van Til (lote II); 13 eixos e 8 fichas de recepção Clark–Platão (lote III); 12 eixos e 5 registros de recepção Clark–Aristóteles (lote IV); 12 eixos e 8 registros de recepção Clark–Plotino (lote V). |
 | 2 | Enciclopédia | Pendente de revisão sistemática. |
 | 3 | Glossário | Pendente de revisão sistemática. |
 | 4 | Sofia | Pendente de revisão sistemática. |
@@ -111,3 +111,12 @@ A versão portuguesa e a inglesa devem ter equivalência substantiva. Preservar 
 - Validação: compilação dos scripts internos; comparação com a versão anterior confirmou que somente os campos de prosa do lote foram modificados, preservando 41 registros primários e pistas, 27 localizações arquivísticas, 11 trilhas documentais, títulos, referências, estatutos de evidência e remissões. Renderização isolada da função em português e inglês, com auxiliares simulados, preservou 96 atributos href e 1 atributos id por idioma.
 - Limites: não houve novo cotejo integral das fontes, validação de links externos, teste visual em navegador real ou confirmação da implantação pública. O teste isolado não substitui a integração completa do site.
 - Próximo lote recomendado: Clark–Plotino.
+
+### Registro do quinto lote
+
+- Arquivo: index.html, eixos de investigação e registros de recepção acadêmica do Dossiê 03.
+- Revisão: 20 unidades bilíngues (12 eixos e 8 registros), distinguindo exegese plotiniana, crítica lógica, análise filológica, teologia cristã e recepção acadêmica. Preservação dos termos gregos e localizadores das Enéadas.
+- Commit: ff8c618e0f05e82596b8341f225849404c59f7d3; cache 7.6.57 (5a939bca6e7fa15c3c36c74f685ea521c2025c37).
+- Validação: compilação dos scripts internos e do service worker; comparação com a versão anterior confirmou alteração exclusiva dos campos de prosa do lote e preservação dos 23 registros primários e pistas, 2 localizações arquivísticas, 11 trilhas documentais, títulos, referências, estatutos de evidência e remissões. Renderização isolada em português e inglês, com léxico do repositório e auxiliares de tradução e apresentação simplificados, preservou 85 atributos href (23 remissões ao glossário) e 1 atributo id por idioma.
+- Limites: revisão editorial do corpus existente; não houve novo cotejo integral das fontes, verificação de links externos, teste visual em navegador real ou confirmação da implantação pública. O teste isolado não substitui a integração completa do site.
+- Próximo lote recomendado: Clark–Tomás de Aquino.
