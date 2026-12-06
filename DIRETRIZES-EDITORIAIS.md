@@ -129,3 +129,11 @@ A versão portuguesa e a inglesa devem ter equivalência substantiva. Preservar 
 - Validação: compilação dos scripts internos e do service worker; comparação com a versão anterior confirmou alteração restrita às duas declarações de dados e à prosa da função do Dossiê 05, preservando títulos, metadados, fontes e remissões. Renderização isolada com léxico do repositório e auxiliares de apresentação simplificados confirmou preservação de 38 atributos href (12 remissões ao glossário) e 1 atributo id por idioma.
 - Limites: revisão editorial do corpus existente, sem novo cotejo integral das fontes, verificação de links externos, inspeção visual em navegador real ou confirmação de implantação pública. Não implica demonstração ou refutação conclusiva das teses em disputa.
 - Próximo passo recomendado: revisar os registros de interlocução ainda em desenvolvimento e, em seguida, iniciar a revisão sistemática da Enciclopédia. Distinguir verbetes e sínteses existentes de dossiês ainda não desenvolvidos.
+
+### Registro do sétimo lote — 5 de dezembro de 2026
+
+- Arquivos: index.html e sw.js (cache 7.6.59).
+- Revisão: registros preliminares de Agostinho, Hume, Kant, Hegel, Barth e Dooyeweerd, em português e inglês, preservando seu estatuto de pesquisas em preparação. A primeira etapa da Enciclopédia revisa as aberturas dos estudos sobre Jonas Madureira e Nestório, distinguindo atribuição, fonte e avaliação.
+- Apresentação: o índice agora indica as cinco seções temáticas efetivamente exibidas; a rubrica “Fontes iniciais” não aparece quando sua lista está vazia. As bibliografias dos dossiês e as referências de enquadramento permanecem disponíveis.
+- Validação antes da publicação: compilação dos scripts; comparação dos dados e da geração HTML nos dois idiomas. A página de Interlocuções preservou 12 registros, 1.150 ocorrências de links e 126 identificadores por idioma. Os seis dossiês completos produziram a mesma saída HTML; as 13 entradas da Enciclopédia foram conservadas.
+- Alcance: revisão da prosa existente, sem novo cotejo integral de fontes primárias ou de todos os endereços externos.
