@@ -1,0 +1,77 @@
+# Diretrizes editoriais do Instituto de Estudos Gordon Haddon Clark
+
+Versão 1.0 — 5 de dezembro de 2026
+
+## 1. Finalidade e abrangência
+
+Estas diretrizes constituem a norma permanente de redação, revisão, tradução e publicação do Instituto. Aplicam-se aos dossiês, interlocuções, enciclopédia, glossário, Sofia, biografia, biblioteca, arquivo e apresentações institucionais. A inspiração metodológica na exposição filosófica de Gordon Haddon Clark não implica imitação artificial de seu estilo nem adesão indiscriminada às suas teses.
+
+## 2. Princípios
+
+1. Clareza expositiva: preferir prosa articulada, frases completas e transições explícitas, sem linguagem telegráfica.
+2. Precisão conceitual: definir os termos decisivos, distinguir suas acepções históricas e evitar equivocação.
+3. Consistência lógica: distinguir premissas, inferências e conclusões; indicar premissas adicionais quando necessárias.
+4. Imparcialidade: aplicar a Clark, seus defensores e interlocutores o mesmo padrão de evidência e argumentação.
+5. Rigor historiográfico: distinguir acontecimento, testemunho, atribuição, interpretação e avaliação.
+6. Rastreabilidade documental: conservar autoria, título, edição, data, páginas, links e localizadores efetivamente verificados.
+7. Didática filosófica: apresentar o problema, reconstruir as posições, esclarecer divergências e formular conclusão proporcional à evidência.
+
+## 3. Organização dos gêneros
+
+- Dossiês e interlocuções: problema; contexto histórico e conceitual; exposição das posições em sua formulação mais defensável; exame das premissas e consequências; objeções; síntese provisória; documentação.
+- Enciclopédia: definição, contexto, desenvolvimento, controvérsias, relações conceituais e fontes.
+- Glossário: definição precisa e breve, acepções relevantes, distinções, uso em Clark quando documentado e remissões. A concisão própria do gênero não deve ser confundida com redação truncada.
+- Sofia: delimitação da disciplina, problemas, conceitos, métodos, história e relações com o sistema clarkiano.
+- Biografia: sequência cronológica e contexto, com atribuição clara de testemunhos e distinção entre fatos e interpretação.
+- Biblioteca e arquivo: registros bibliográficos e metadados normalizados; não converter campos técnicos em ensaios nem confundir registro de uma obra com leitura ou conferência de seu conteúdo.
+- Apresentações institucionais: linguagem direta, informativa e sóbria.
+
+## 4. Evidência e atribuição
+
+Distinguir expressamente:
+
+- afirmação explícita do autor;
+- paráfrase ou reconstrução interpretativa;
+- consequência lógica demonstrada, com suas premissas;
+- hipótese plausível ainda não demonstrada;
+- avaliação editorial ou confessional.
+
+Não atribuir ao autor uma consequência que ele não formulou sem identificá-la como inferência do intérprete. Não confundir semelhança terminológica com identidade conceitual, relação histórica com dependência textual, nem identificação bibliográfica com consulta integral.
+
+As fontes primárias têm prioridade na reconstrução de uma posição. A literatura secundária deve ser identificada como interpretação ou testemunho, conforme o caso. Registrar se a edição foi consultada diretamente, conhecida por citação indireta ou apenas localizada. Não inventar citações, páginas, traduções ou dados biográficos. Não reescrever citações diretas como se fossem palavras do autor. Preservar a indicação de controvérsias, lacunas e limites documentais.
+
+## 5. Idiomas e apresentação
+
+A versão portuguesa e a inglesa devem ter equivalência substantiva. Preservar termos técnicos e originais gregos, latinos ou siríacos quando pertinentes, com glosas contextualizadas. Distinguir tradução de transcrição. Diagramas e quadros devem esclarecer a exposição, não substituí-la. Identificadores de programação, marcadores internos e localizadores técnicos não devem aparecer indevidamente ao leitor.
+
+## 6. Protocolo de revisão e publicação
+
+1. Delimitar o lote e identificar o estado anterior recuperável no Git.
+2. Examinar o texto e seus elementos documentais antes da alteração.
+3. Reescrever a exposição sem modificar indevidamente a tese, a atribuição, a cronologia ou a documentação.
+4. Separar revisão editorial de correção factual. Toda correção substantiva exige fundamentação e registro próprios.
+5. Comparar textos e verificar preservação de referências, links, identificadores, remissões, traduções e estruturas de navegação.
+6. Validar sintaxe, geração das seções e demais testes disponíveis antes da publicação do lote.
+7. Registrar o resultado, os arquivos modificados, o escopo e os limites da validação. Não declarar implantação pública confirmada sem evidência.
+8. Atualizar a versão de cache quando houver alteração de arquivos distribuídos ao leitor. Preservar a arquitetura e evitar mudanças globais indiscriminadas.
+
+## 7. Programa de revisão
+
+| Ordem | Área | Estado em 05/12/2026 |
+|---|---|---|
+| 1 | Dossiês e interlocuções | Em execução por lotes: estudo Clark–Madureira (revisão anterior); 12 sínteses analíticas Clark–Nestório (primeiro lote do programa formal). |
+| 2 | Enciclopédia | Pendente de revisão sistemática. |
+| 3 | Glossário | Pendente de revisão sistemática. |
+| 4 | Sofia | Pendente de revisão sistemática. |
+| 5 | Biografia e desenvolvimento intelectual | Pendente de revisão sistemática. |
+| 6 | Biblioteca e arquivo | Pendente de revisão sistemática. |
+| 7 | Apresentações institucionais | Pendente de revisão sistemática. |
+
+### Registro do primeiro lote
+
+- Arquivo: nestorio-dossier.js.
+- Revisão: doze sínteses analíticas, antes em português, agora em prosa articulada com versões portuguesa e inglesa (26 parágrafos em cada idioma).
+- Commit: ad38d1647798eed913f8bc1d2060ede8ca887939.
+- Validação: compilação JavaScript e geração HTML nos dois idiomas; preservação da sequência de 250 atributos href e 45 atributos id em cada versão.
+- Escopo: revisão editorial; não representa novo cotejo integral das fontes primárias nem validação de disponibilidade de cada URL externa.
+- Próximo lote recomendado: interlocução Clark–Van Til, seguido dos demais dossiês conforme a complexidade documental.
