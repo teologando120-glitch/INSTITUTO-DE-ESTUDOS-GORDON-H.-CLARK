@@ -59,7 +59,7 @@ A versão portuguesa e a inglesa devem ter equivalência substantiva. Preservar 
 
 | Ordem | Área | Estado em 05/12/2026 |
 |---|---|---|
-| 1 | Dossiês e interlocuções | Em execução por lotes: Clark–Madureira (revisão anterior); 12 sínteses Clark–Nestório (lote I); 11 eixos e 8 registros de genealogia Clark–Van Til (lote II). |
+| 1 | Dossiês e interlocuções | Em execução por lotes: Clark–Madureira (revisão anterior); 12 sínteses Clark–Nestório (lote I); 11 eixos e 8 registros de genealogia Clark–Van Til (lote II); 13 eixos e 8 fichas de recepção Clark–Platão (lote III). |
 | 2 | Enciclopédia | Pendente de revisão sistemática. |
 | 3 | Glossário | Pendente de revisão sistemática. |
 | 4 | Sofia | Pendente de revisão sistemática. |
@@ -93,3 +93,12 @@ A versão portuguesa e a inglesa devem ter equivalência substantiva. Preservar 
 - Falha confirmada em simulação: a alteração de idioma em uma subseção podia manter o conteúdo no idioma anterior. Correção: atualização explícita da renderização ao mudar o idioma, preservando o destino da navegação. Commit efd6f3c1c777ffe2f065c18ab195e442e9b78bf8.
 - Cache: ghc-v7.6.54-audit-language (commit eae8292bfe29ee52fcbd899c721a3fff40add79d).
 - Limites: testes de geração e navegação simulada, não inspeção integral em navegador real. O endereço público não pôde ser consultado pelo ambiente de auditoria; a implantação no Cloudflare, a disponibilidade externa e os links de terceiros permanecem não confirmados.
+
+### Registro do terceiro lote
+
+- Arquivo: index.html, eixos de investigação e fichas de recepção crítica do Dossiê 01.
+- Revisão: 21 unidades bilíngues, organizadas em 37 parágrafos por idioma; distinção entre convergência argumentativa, apropriação seletiva, influência histórica e identidade de sistemas.
+- Commit: 5c4298d9ee671257248685fe1eccb4efc483f2a5; cache 7.6.55 (c4f3c55579acf67e0f6a267e9818650056956b88).
+- Validação: compilação dos scripts internos e geração do dossiê nos dois idiomas com as dependências reais do repositório; sequência de 169 links e 2 identificadores por versão preservada, assim como metadados, referências e verbetes associados.
+- Limites: revisão editorial do corpus existente, sem nova conferência integral das fontes, teste visual em navegador ou confirmação do deploy público.
+- Próximo lote recomendado: Clark–Aristóteles.
