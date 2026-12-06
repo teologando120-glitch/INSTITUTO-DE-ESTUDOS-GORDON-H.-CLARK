@@ -84,3 +84,12 @@ A versão portuguesa e a inglesa devem ter equivalência substantiva. Preservar 
 - Validação: sintaxe dos scripts internos, geração das duas seções em ambos os idiomas, preservação de 45 atributos href e 8 atributos id na renderização testada; metadados, referências e termos relacionados inalterados.
 - Limites: não houve novo cotejo de fontes primárias, teste integral do navegador ou confirmação do deploy público.
 - Próximo lote recomendado: dossiê Clark–Platão.
+
+### Auditoria técnica — 5 de dezembro de 2026
+
+- Revisão editorial: confirmada a preservação dos lotes Clark–Madureira, Clark–Nestório e Clark–Van Til na branch principal. Próximo lote: Clark–Platão.
+- Teste de geração HTML dos dossiês 01, 02, 03, 05, 11 e 12: aprovado em português e inglês, com as dependências JavaScript do repositório.
+- Navegação interna: 172 ocorrências de links profundos por idioma nos dossiês 11 e 12; todos os destinos identificados no HTML gerado. Nenhum identificador duplicado nos seis dossiês examinados.
+- Falha confirmada em simulação: a alteração de idioma em uma subseção podia manter o conteúdo no idioma anterior. Correção: atualização explícita da renderização ao mudar o idioma, preservando o destino da navegação. Commit efd6f3c1c777ffe2f065c18ab195e442e9b78bf8.
+- Cache: ghc-v7.6.54-audit-language (commit eae8292bfe29ee52fcbd899c721a3fff40add79d).
+- Limites: testes de geração e navegação simulada, não inspeção integral em navegador real. O endereço público não pôde ser consultado pelo ambiente de auditoria; a implantação no Cloudflare, a disponibilidade externa e os links de terceiros permanecem não confirmados.
