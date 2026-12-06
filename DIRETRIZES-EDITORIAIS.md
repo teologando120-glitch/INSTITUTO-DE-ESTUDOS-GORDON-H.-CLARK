@@ -60,12 +60,12 @@ A versão portuguesa e a inglesa devem ter equivalência substantiva. Preservar 
 | Ordem | Área | Estado em 05/12/2026 |
 |---|---|---|
 | 1 | Dossiês e interlocuções | Em execução por lotes: Clark–Madureira (revisão anterior); 12 sínteses Clark–Nestório (lote I); 11 eixos e 8 registros de genealogia Clark–Van Til (lote II); 13 eixos e 8 fichas de recepção Clark–Platão (lote III); 12 eixos e 5 registros de recepção Clark–Aristóteles (lote IV); 12 eixos e 8 registros de recepção Clark–Plotino (lote V); 4 eixos, 14 notas documentais e 4 passagens de Clark–Tomás de Aquino (lote VI). |
-| 2 | Enciclopédia | Pendente de revisão sistemática. |
-| 3 | Glossário | Pendente de revisão sistemática. |
-| 4 | Sofia | Pendente de revisão sistemática. |
-| 5 | Biografia e desenvolvimento intelectual | Pendente de revisão sistemática. |
-| 6 | Biblioteca e arquivo | Pendente de revisão sistemática. |
-| 7 | Apresentações institucionais | Pendente de revisão sistemática. |
+| 2 | Enciclopédia | Lotes VII–VIII: aberturas dos 13 estudos revistas; referências e questões críticas preservadas. |
+| 3 | Glossário | Lote VIII: apresentação e oito verbetes de base revistos; estrutura e rede de remissões integralmente conferidas. |
+| 4 | Sofia | Lote VIII: enquadramento histórico das 13 disciplinas revisto. |
+| 5 | Biografia e desenvolvimento intelectual | Lote VIII: apresentação do percurso, da cronologia e da periodização revista; documentação preservada. |
+| 6 | Biblioteca e arquivo | Lote VIII: orientações de leitura do catálogo, acesso documental e inventários revistas. |
+| 7 | Apresentações institucionais | Lote VIII: textos de entrada de Início, Pesquisa, Videoteca, Mapa, Contato e perfil do pesquisador revistos. |
 
 ### Registro do primeiro lote
 
@@ -137,3 +137,11 @@ A versão portuguesa e a inglesa devem ter equivalência substantiva. Preservar 
 - Apresentação: o índice agora indica as cinco seções temáticas efetivamente exibidas; a rubrica “Fontes iniciais” não aparece quando sua lista está vazia. As bibliografias dos dossiês e as referências de enquadramento permanecem disponíveis.
 - Validação antes da publicação: compilação dos scripts; comparação dos dados e da geração HTML nos dois idiomas. A página de Interlocuções preservou 12 registros, 1.150 ocorrências de links e 126 identificadores por idioma. Os seis dossiês completos produziram a mesma saída HTML; as 13 entradas da Enciclopédia foram conservadas.
 - Alcance: revisão da prosa existente, sem novo cotejo integral de fontes primárias ou de todos os endereços externos.
+
+### Registro do oitavo lote — 6 de dezembro de 2026 (UTC)
+
+- Continuação em português e inglês, na ordem definida: Enciclopédia, Glossário, Sofia, Biografia, Biblioteca, Arquivo e apresentações institucionais.
+- Revisão de 46 unidades bilíngues: 11 aberturas da Enciclopédia (as duas restantes haviam sido revistas no lote VII), oito definições do Glossário, os enquadramentos das 13 disciplinas de Sofia e 14 passagens de apresentação e orientação.
+- A Enciclopédia distingue a formulação de Clark das perguntas do Instituto; em Lógica, o critério da validade dedutiva está explícito. No Glossário, a introdução já não identifica as definições de Douma pela sua posição variável na lista. Na Biografia, distinguem-se a cronologia factual e a periodização interpretativa. Na Biblioteca e no Arquivo, um registro bibliográfico não equivale à consulta do documento.
+- Validação prévia: compilação JavaScript; comparação do HTML gerado em 60 combinações de seção/idioma; preservação de links, identificadores, classes e ações. A comparação do repositório preservou 13 estudos enciclopédicos, 191 verbetes, 242 registros do catálogo, 93 entradas do radar, 24 registros do arquivo Clark–Van Til, 35 referências biográficas e 23 registros da periodização. Os dados dos dossiês, a cronologia, as fontes e as rotas ficaram inalterados.
+- Distribuição: atualização do cache para 7.6.60. A revisão é editorial; não constitui cotejo dos 191 verbetes, validação individual de todos os endereços externos ou atualização factual de credenciais.
