@@ -15,8 +15,10 @@
     const english = root.lang === 'en';
     const label = dark ? (english ? 'Light mode' : 'Modo claro')
                        : (english ? 'Dark mode' : 'Modo escuro');
-    control.querySelector('[aria-hidden]').textContent = dark ? '☀' : '☾';
-    control.querySelector('.theme-label').textContent = label;
+    control.querySelector('[aria-hidden]').textContent = '◐';
+    control.querySelector('.theme-label').hidden = true;
+    control.setAttribute('aria-label', label);
+    control.title = label;
   }
   apply();
   document.addEventListener('DOMContentLoaded', () => {
