@@ -1,0 +1,12 @@
+[data-glossary-view] [hidden]{display:none!important}
+.glossary-controls{margin:1.25rem 0 .75rem}
+.glossary-controls label{display:block;font:650 .95rem/1.5 system-ui,sans-serif;margin-bottom:.35rem}
+.glossary-controls input{box-sizing:border-box;width:min(100%,36rem);min-height:44px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:.4rem;padding:.5rem .7rem;font:inherit}
+.glossary-alphabet{display:flex;flex-wrap:wrap;gap:.35rem;margin:.75rem 0 0}
+.glossary-alphabet button,.glossary-theme{min-width:44px;min-height:44px;padding:.35rem .55rem;border:1px solid var(--line);border-radius:.4rem;font:650 .87rem/1.35 system-ui,sans-serif;color:var(--ink);background:var(--card);cursor:pointer}
+.glossary-alphabet button[aria-pressed="true"]{background:#203b4d;color:#fff;border-color:#203b4d}
+html[data-color-theme="dark"] .glossary-alphabet button[aria-pressed="true"]{background:#e2cd97;color:#162939;border-color:#e2cd97}
+.glossary-controls :focus-visible,.glossary-theme:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.lex-entry summary{cursor:pointer;overflow-wrap:anywhere}
+.lex-entry[id],article[id^="lex-"]{scroll-margin-top:1rem}
+.lex-related a,.lex-source a{overflow-wrap:anywhere}
