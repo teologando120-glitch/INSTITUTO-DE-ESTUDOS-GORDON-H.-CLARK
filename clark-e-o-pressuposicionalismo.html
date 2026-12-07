@@ -28,6 +28,11 @@ html[data-color-theme="dark"] .ghc-presup-root{--presup-card:#192b39;--presup-li
 .ghc-presup-root .ghc-presup-top{margin:0}
 .ghc-presup-root [data-theme-toggle]{min-height:44px;padding:.4rem .75rem;background:var(--presup-card);border:1px solid var(--presup-line);border-radius:.5rem;color:var(--presup-link);font:650 .875rem/1.35 system-ui,sans-serif;cursor:pointer;white-space:nowrap}
 .ghc-presup-root [data-theme-toggle]:hover{border-color:var(--presup-link)}
+
+/* Wider reading measure on notebooks and desktops. */
+@media (min-width: 900px){
+  .ghc-presup-root{max-width:clamp(48rem,72vw,64rem);font-size:clamp(1.2rem,1.03rem + .3vw,1.35rem)}
+}
 </style>
 </head>
 <body>
