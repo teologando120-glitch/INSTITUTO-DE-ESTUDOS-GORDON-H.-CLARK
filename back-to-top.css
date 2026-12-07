@@ -1,0 +1,30 @@
+/* The same button on the SPA and on stand-alone reading pages. */
+#back-to-top {
+  box-sizing:border-box;
+  position:fixed;
+  z-index:90;
+  right:max(20px,calc(env(safe-area-inset-right,0px) + 10px));
+  bottom:max(20px,calc(env(safe-area-inset-bottom,0px) + 10px));
+  width:48px;
+  height:48px;
+  min-height:48px;
+  margin:0;
+  padding:0;
+  display:grid;
+  place-items:center;
+  border:1px solid #d4b97a;
+  border-radius:8px;
+  background:#17394d;
+  color:#fff;
+  box-shadow:0 3px 12px #0004;
+  cursor:pointer;
+}
+#back-to-top[hidden]{display:none!important}
+#back-to-top:hover{background:#244e65}
+#back-to-top:focus-visible{outline:3px solid #b49a62;outline-offset:3px}
+#back-to-top svg{display:block;width:22px;height:22px}
+@media(max-width:650px){
+  #back-to-top {right:max(12px,calc(env(safe-area-inset-right,0px) + 8px));bottom:max(12px,calc(env(safe-area-inset-bottom,0px) + 8px))}
+}
+@media(prefers-reduced-motion:reduce){#back-to-top{transition:none;transform:none!important}}
+@media print{#back-to-top{display:none!important}}
