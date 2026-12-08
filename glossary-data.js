@@ -146,3 +146,49 @@ for(const id of ["racionalismo","autonomia-da-razao","paradoxo","pessoa","hipost
   add(['opiniao-verdadeira'],['https://www.douglasdouma.com/2016/09/28/elements-of-gordon-clarks-theory-of-knowledge/','Consultar citação em Douma (2016), C.5','See the quotation in Douma (2016), C.5']);
   add(['realismo-dos-universais','nominalismo','teoria-das-formas','reminiscencia-anamnese','participacao-methexis','argumento-do-terceiro-homem','demiurgo','ecletismo-filosofico','iluminacao-divina'],['#debates/01','Dossiê Clark–Platão','Clark–Plato dossier']);
 })();
+
+/* Teodiceia: distinções documentadas e remissões editoriais. */
+(() => {
+  const article = (id) => ['/a-teodiceia-clarkiana#'+id,'Estudo — A teodiceia clarkiana','Study — Clark’s theodicy (in Portuguese)'];
+  const clark1932='https://www.trinityfoundation.org/journal.php?id=75';
+  const clark1954='https://en.wikisource.org/wiki/The_Southern_Presbyterian_Journal/Volume_13/Number_27/Providence';
+  const clark1961='https://www.monergism.com/thethreshold/sdg/evilproblem.html';
+  const wcf='https://www.opc.org/wcf.html';
+  const rows=new Map(documentedLexicon.map(x=>[lexId(x),x]));
+  const link=(a,b)=>{for(const [x,y] of [[a,b],[b,a]])lexRelations[x]=[...new Set([...(lexRelations[x]||[]),y])];};
+  function add(pt,en,definition,translation,ref,url,section,related){
+    const row=[pt,en,definition,translation,ref,'Síntese editorial; não é citação literal. / Editorial synthesis, not a verbatim quotation.',url,null,null,true,[article(section)],['Filosofia da religião e teologia','Philosophy of religion and theology']];
+    const id=lexId(row);if(rows.has(id))throw Error('Verbete duplicado: '+id);
+    rows.set(id,row);documentedLexicon.push(row);for(const name of related)link(id,name);
+  }
+  add('Decreto divino','Divine decree',
+    'Na Confissão de Fé de Westminster, Deus ordena tudo quanto acontece sem abolir as causas secundárias nem violentar a vontade das criaturas. Clark distingue decretar que uma ação aconteça de praticá-la ou aprová-la. O decreto diz respeito também aos meios; o preceito diz respeito ao que a criatura deve fazer.',
+    'In the Westminster Confession, God ordains whatever comes to pass without abolishing secondary causes or violating the will of creatures. Clark distinguishes decreeing that an action occur from performing or approving it. The decree includes the means; the precept concerns what the creature ought to do.',
+    'CFW III.1 e V.2–4; CLARK, What Do Presbyterians Believe? (1965), comentário a III.1.',wcf,'sec-3',['providencia','causas-secundarias','autoria-do-pecado','determinismo-teologico']);
+  add('Providência','Providence',
+    'Governo pelo qual Deus sustenta e dirige as criaturas, suas ações e os acontecimentos. Distingue-se do decreto eterno como sua realização na ordem criada. Na CFW e em Clark, Deus efetua seus propósitos por meio de causas secundárias reais; a contingência ou voluntariedade desses meios não institui uma esfera independente de Deus.',
+    'God’s sustaining and ordering of creatures, their actions, and events. It is distinguished from the eternal decree as its execution in the created order. In the Westminster Confession and in Clark, God accomplishes his purposes through real secondary causes; their contingency or voluntariness does not establish a sphere independent of God.',
+    'CFW V.1–3; CLARK, Providence (1954); What Do Presbyterians Believe? (1965), comentário a V.1–3.',clark1954,'sec-3',['causa-ultima','causas-secundarias','soberania-divina']);
+  add('Ex lex','Ex lex',
+    'Expressão pela qual Clark indica que Deus não está sob a lei dada às criaturas nem responde a um legislador superior. Não significa que o poder torne uma injustiça justa ou que Deus aprove o pecado. Uma coisa é o decreto do legislador; outra é o ato pelo qual a criatura viola o preceito que a obriga.',
+    'Clark’s expression for God’s not being subject to the law given to creatures or accountable to a higher lawgiver. It does not mean that power turns injustice into justice or that God approves sin. The lawgiver’s decree is distinct from the creature’s act of violating its binding precept.',
+    'CLARK, Deus e o mal: o problema resolvido (2010), “Distorções e Precauções”; CALVINO, As Institutas, III.23.2.',clark1961,'a-que-lei-deus-estaria-sujeito',['decreto-divino','imputacao-moral','soberania-divina','autoria-do-pecado']);
+  add('Imputação moral','Moral imputation',
+    'Atribuição normativa de um ato ou de sua culpa a um agente. Identificar a causa de um acontecimento não basta para estabelecer culpa: é preciso distinguir a participação de cada agente e a norma que o obriga. Para Clark, responsabilidade envolve a possibilidade de ser justamente recompensado ou punido, não apenas a possibilidade de sofrer uma sanção.',
+    'The normative attribution of an act or its guilt to an agent. Identifying a cause is not enough to establish guilt: one must distinguish each agent’s participation and the norm that binds that agent. For Clark, responsibility involves being liable to just reward or punishment, not merely being liable to a sanction.',
+    'CLARK, Determinism and Responsibility (1932), p. 20–22; Deus e o mal (2010), “Distorções e Precauções”.',clark1932,'sec-5',['responsabilidade-moral','autoria-do-pecado','livre-agencia']);
+  add('Mera permissão','Bare permission',
+    'Concepção segundo a qual Deus apenas não impede a ocorrência de um ato, sem ordená-lo providencialmente. A CFW V.4 nega que a providência sobre a queda e os pecados se reduza a isso. Clark observa ainda que, entre criaturas, a mera não intervenção não exclui culpa quando havia dever e possibilidade de agir. O exemplo não transfere ao Criador o dever do agente humano.',
+    'The idea that God merely refrains from preventing an act without providentially ordering it. Westminster Confession V.4 denies that providence over the fall and sins amounts to this. Clark also notes that, among creatures, not intervening does not exclude guilt where there was a duty and capacity to act. The example does not transfer the human agent’s duty to the Creator.',
+    'CFW V.4; CLARK, Deus e o mal: o problema resolvido (2010), “Livre-arbítrio”.',clark1961,'sec-4',['providencia','decreto-divino','imputacao-moral','causa-ultima']);
+  add('Mal moral e calamidade','Moral evil and calamity',
+    'Mal moral é a transgressão de um agente; calamidade é a adversidade sofrida. Uma calamidade pode resultar de ações moralmente más sem que a pessoa atingida seja culpada. Na leitura de Isaías 45.7, deve-se distinguir o campo semântico de rāʿ, que inclui ambos os sentidos, da determinação do seu referente no oráculo.',
+    'Moral evil is an agent’s transgression; calamity is adversity suffered. Calamity may result from morally wrongful acts without implying that those harmed are guilty. In reading Isaiah 45:7, the semantic range of rāʿ, which includes both senses, must be distinguished from its referent in the oracle.',
+    'Is 45.5–8; CLARK, Predestinação (2019), p. 160–163; Desultory New Testament Curiosities, discussão de Is 45.7.', 'https://gordonhclark.com/desultory-new-testament-curiosities-by-gordon-h-clark/','sec-6',['teodiceia','providencia','imputacao-moral']);
+  for(const [id,section] of Object.entries({
+    'autoria-do-pecado':'sec-4','causa-ultima':'sec-4','causas-secundarias':'sec-3','determinismo-teologico':'sec-5','livre-agencia':'sec-5',
+    'responsabilidade-moral':'sec-5','soberania-divina':'sec-7','teodiceia':'sec-10','inspiracao-verbal-e-plenaria':'sec-3'
+  })){
+    const row=rows.get(id);row[10]=[...(row[10]||[]),article(section)];
+  }
+})();
