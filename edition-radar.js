@@ -1,7 +1,7 @@
 /* Bibliographic edition records. Only evidence-backed entries; no inferred translations. */
 const GHC_EDITION_RADAR = {
   "schemaVersion": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "initial": "2026-12-01",
   "languages": [
     "en",
@@ -1562,6 +1562,40 @@ const GHC_EDITION_RADAR = {
       "recorded": "2026-12-07",
       "notePT": "Edição histórica documentada na bibliografia da Gordon H. Clark Foundation, pp. 1–2; acesso integral e estoque não presumidos.",
       "noteEN": "Historical edition documented in the Gordon H. Clark Foundation bibliography, pp. 1–2; full access and stock not assumed."
+    },
+    {
+      "id": "en-education-eerdmans-1946",
+      "work": "A Christian Philosophy of Education",
+      "title": "A Christian philosophy of education",
+      "publisher": "Wm. B. Eerdmans publishing company",
+      "year": 1946,
+      "source": "https://openlibrary.org/books/OL6500130M/A_Christian_philosophy_of_education",
+      "additionalSource": "https://books.google.com/books/about/A_Christian_Philosophy_of_Education.html?id=9vsDAQAAIAAJ",
+      "notePT": "217 p.; LCCN 46008097. Registro bibliográfico, sem presumir acesso integral.",
+      "noteEN": "217 pp.; LCCN 46008097. Bibliographic record, no full access assumed.",
+      "language": "en",
+      "country": "US",
+      "status": "published",
+      "format": "book",
+      "sourceType": "library-catalogue",
+      "recorded": "2026-12-08"
+    },
+    {
+      "id": "en-presbyterians-pr-1965",
+      "work": "What Do Presbyterians Believe?",
+      "title": "What Do Presbyterians Believe?: The Westminster Confession, Yesterday and Today",
+      "publisher": "Presbyterian and Reformed Publishing Company",
+      "year": 1965,
+      "source": "https://lancasterlibrary.moravian.edu/bib/1028",
+      "additionalSource": "https://books.google.com/books/about/What_Do_Presbyterians_Believe.html?id=8Rjh0AEACAAJ",
+      "notePT": "Edição revista, xiv, 284 p. ISBN divergente entre catálogos, omitido até cotejo de formato. Acesso integral não presumido.",
+      "noteEN": "Revised edition, xiv, 284 pp. Conflicting catalogue ISBNs omitted pending format verification. Full access not assumed.",
+      "language": "en",
+      "country": "US",
+      "status": "published",
+      "format": "book",
+      "sourceType": "library-catalogue",
+      "recorded": "2026-12-08"
     }
   ],
   "history": [
@@ -1620,6 +1654,13 @@ const GHC_EDITION_RADAR = {
       "count": 9,
       "pt": "Nove edições históricas em inglês documentadas na bibliografia da Gordon H. Clark Foundation; não são novas obras.",
       "en": "Nine historical English editions documented in the Gordon H. Clark Foundation bibliography; not new works."
+    },
+    {
+      "date": "2026-12-08",
+      "type": "audit",
+      "count": 2,
+      "pt": "Duas edições históricas inglesas individualizadas em catálogos bibliográficos; ISBN divergente omitido.",
+      "en": "Two historical English editions identified in library catalogues; conflicting ISBN omitted."
     }
   ],
   "sources": [
