@@ -1,7 +1,7 @@
 /* Bibliographic edition records. Only evidence-backed entries; no inferred translations. */
 const GHC_EDITION_RADAR = {
   "schemaVersion": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "initial": "2026-12-01",
   "languages": [
     "en",
@@ -263,7 +263,7 @@ const GHC_EDITION_RADAR = {
       "id": "pt-lord",
       "work": "Lord God of Truth",
       "language": "pt",
-      "title": "Senhor Deus da Verdade",
+      "title": "Senhor Deus da Verdade & De Magistro",
       "publisher": "Editora Monergismo",
       "country": "BR",
       "status": "published",
@@ -271,8 +271,13 @@ const GHC_EDITION_RADAR = {
       "source": "https://www.editoramonergismo.com.br/livro/senhor-deus-da-verdade",
       "sourceType": "publisher",
       "recorded": "2026-12-01",
-      "notePT": "Edição conjunta com De Magistro, de Agostinho; não atribuir a Clark a obra de Agostinho.",
-      "noteEN": "Joint edition with Augustine’s De Magistro; do not attribute Augustine’s work to Clark."
+      "notePT": "Edição conjunta com De Magistro, de Agostinho; não atribuir a Clark a obra de Agostinho. Primeira edição brasileira, 156 p.; tradução de De Magistro por Ângelo Ricci. ISBN da edição conjunta.",
+      "noteEN": "Joint edition with Augustine’s De Magistro; do not attribute Augustine’s work to Clark. First Brazilian edition, 156 pp.; De Magistro translated by Ângelo Ricci. ISBN of joint edition.",
+      "year": 2018,
+      "isbn": "9788569980650",
+      "translator": "Felipe Sabino de Araújo Neto; Marcelo Herberts",
+      "reviewer": "Fabrício Tavares de Moraes",
+      "additionalSource": "https://www.clcportugal.com/Files/DownloadFile.aspx?FUID=a957759d-f273-48c7-9060-f28b894c6493#page=6"
     },
     {
       "id": "pt-three",
@@ -1596,6 +1601,54 @@ const GHC_EDITION_RADAR = {
       "format": "book",
       "sourceType": "library-catalogue",
       "recorded": "2026-12-08"
+    },
+    {
+      "status": "published",
+      "recorded": "2026-12-09",
+      "id": "en-education-trinity-1988",
+      "work": "A Christian Philosophy of Education",
+      "title": "A Christian philosophy of education",
+      "language": "en",
+      "publisher": "Trinity Foundation",
+      "country": "US",
+      "format": "book",
+      "year": 1988,
+      "isbn": "0940931206",
+      "source": "https://openlibrary.org/books/OL2093509M/A_Christian_philosophy_of_education",
+      "sourceType": "library-catalogue",
+      "notePT": "Segunda edição revista, xiii, 258 p.; LCCN 88138303. Distinta da primeira edição de 1946; relação com a oferta comercial genérica ainda não determinada.",
+      "noteEN": "Second revised edition, xiii, 258 pp.; LCCN 88138303. Distinct from the 1946 first edition; relationship to generic commercial listing undetermined."
+    },
+    {
+      "status": "published",
+      "recorded": "2026-12-09",
+      "id": "en-presbyterians-trinity-2001",
+      "work": "What Do Presbyterians Believe?",
+      "title": "What do Presbyterians believe? The Westminster Confession, yesterday and today",
+      "language": "en",
+      "publisher": "Trinity Foundation",
+      "country": "US",
+      "format": "book",
+      "year": 2001,
+      "isbn": "0940931605",
+      "source": "https://openlibrary.org/books/OL3328836M/What_do_Presbyterians_believe",
+      "sourceType": "library-catalogue",
+      "notePT": "Edição revista, xiii, 303 p.; LCCN 2004303709. Acesso integral não presumido; relação com oferta comercial genérica não determinada.",
+      "noteEN": "Revised edition, xiii, 303 pp.; LCCN 2004303709. Full access not assumed; relationship to generic commercial listing undetermined."
+    },
+    {
+      "status": "published",
+      "recorded": "2026-12-09",
+      "id": "pt-lord-logos",
+      "work": "Lord God of Truth",
+      "title": "Senhor Deus da Verdade",
+      "language": "pt",
+      "publisher": "Editora Monergismo",
+      "format": "ebook",
+      "source": "https://www.logos.com/product/190194/senhor-deus-da-verdade",
+      "sourceType": "bookseller-catalogue",
+      "notePT": "Edição digital Logos da publicação conjunta de Clark e Agostinho. A plataforma informa 2018 e ISBN 9788569980650 da edição de origem; ano digital e ISBN próprio não comprovados.",
+      "noteEN": "Digital Logos edition of the joint Clark and Augustine publication. Platform lists 2018 and source edition ISBN 9788569980650; digital release year and distinct ISBN unverified."
     }
   ],
   "history": [
@@ -1661,6 +1714,13 @@ const GHC_EDITION_RADAR = {
       "count": 2,
       "pt": "Duas edições históricas inglesas individualizadas em catálogos bibliográficos; ISBN divergente omitido.",
       "en": "Two historical English editions identified in library catalogues; conflicting ISBN omitted."
+    },
+    {
+      "date": "2026-12-09",
+      "type": "audit",
+      "count": 3,
+      "pt": "Duas edições históricas inglesas e um formato digital Logos individualizados; ficha brasileira de Senhor Deus da Verdade enriquecida sem duplicação.",
+      "en": "Two historical English editions and one Logos digital format identified; Brazilian Lord God of Truth record enriched without duplication."
     }
   ],
   "sources": [
