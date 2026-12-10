@@ -1,4 +1,4 @@
-const CACHE='ghc-v7.6.85';
+const CACHE='ghc-v7.6.86';
 const CORE=['./','./index.html','./editorial-theme.js','./back-to-top.css','./back-to-top.js','./glossary-data.js','./glossary-ui.js','./glossary-ui.css','./lexico','./clark-e-o-pressuposicionalismo','./a-teodiceia-clarkiana','./dossie-02-logica','./aristotle-logic.js','./data.js','./research-dossier.js','./nestorio-dossier.js','./vantil-close-reading.js','./aquinas-first-way.js','./local-corpus.js','./analytical-index.js','./edition-radar.js','./manifest.json','./icon192.png','./icon512.png','./logo-classico.svg','./pix-institucional.svg'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(CORE.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{await Promise.all((await caches.keys()).filter(k=>k.startsWith('ghc-')&&k!==CACHE).map(k=>caches.delete(k)));await self.clients.claim()})()));
