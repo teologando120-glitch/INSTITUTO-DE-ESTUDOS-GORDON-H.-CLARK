@@ -1,7 +1,7 @@
 /* Bibliographic edition records. Only evidence-backed entries; no inferred translations. */
 const GHC_EDITION_RADAR = {
   "schemaVersion": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-15",
   "initial": "2026-12-01",
   "languages": [
     "en",
@@ -256,8 +256,12 @@ const GHC_EDITION_RADAR = {
       "sourceType": "publisher",
       "recorded": "2026-12-01",
       "translator": "Marcos José Soares de Vasconcelos",
-      "notePT": "Conferir paginação e data da edição específica.",
-      "noteEN": "Verify pagination and year of the specific edition."
+      "notePT": "Segunda edição brasileira, 96 p.; primeira edição indicada em 2010 na ficha editorial. Não confundir com data de cadastro comercial.",
+      "noteEN": "Second Brazilian edition, 96 pp.; first edition dated 2010 in editorial credits. Not a commercial listing date.",
+      "year": 2014,
+      "isbn": "9788562478475",
+      "reviewer": "Felipe Sabino de Araújo Neto",
+      "additionalSource": "https://biblia.com/api/plugins/embeddedpreview?historybuttons=false&layout=minimal&navigationbox=false&resourceName=LLS%3ADEUSEOMAL&sharebutton=false"
     },
     {
       "id": "pt-lord",
@@ -335,7 +339,9 @@ const GHC_EDITION_RADAR = {
       "recorded": "2026-12-01",
       "year": 2013,
       "isbn": "9788562478789",
-      "translator": "Marcos Vasconcelos"
+      "translator": "Marcos Vasconcelos",
+      "reviewer": "Felipe Sabino de Araújo Neto",
+      "additionalSource": "https://www.clcportugal.com/Files/DownloadFile.aspx?FUID=ba43cba6-68cf-43ba-a059-dd6c4321c581#page=6"
     },
     {
       "id": "pt-thales",
@@ -657,8 +663,11 @@ const GHC_EDITION_RADAR = {
       "source": "https://www.trinitylectures.org/historiography-secular-and-religious-p-90.html",
       "sourceType": "publisher",
       "recorded": "2026-12-01",
-      "notePT": "Primeira edição Craig Press (1971); segunda edição Trinity Foundation, 1994. Data de referência bibliográfica: 1971. Data da edição comercial específica não necessariamente coincidente.",
-      "noteEN": "First edition Craig Press (1971); second edition Trinity Foundation, 1994. Bibliographic reference year: 1971. The specific commercial edition may differ."
+      "notePT": "Segunda edição, 1994, confirmada pela editora e pelo catálogo EGST. Paginação divergente (366 na editora; xii, 379 no catálogo); cotejo pendente.",
+      "noteEN": "Second edition, 1994, confirmed by publisher and EGST catalogue. Pagination differs (366 publisher; xii, 379 catalogue); collation pending.",
+      "year": 1994,
+      "isbn": "0940931397",
+      "additionalSource": "https://www.libcat.egst.edu.et/cgi-bin/koha/opac-detail.pl?biblionumber=11630"
     },
     {
       "id": "en-audit-the-holy-spirit",
@@ -1649,6 +1658,36 @@ const GHC_EDITION_RADAR = {
       "sourceType": "bookseller-catalogue",
       "notePT": "Edição digital Logos da publicação conjunta de Clark e Agostinho. A plataforma informa 2018 e ISBN 9788569980650 da edição de origem; ano digital e ISBN próprio não comprovados.",
       "noteEN": "Digital Logos edition of the joint Clark and Augustine publication. Platform lists 2018 and source edition ISBN 9788569980650; digital release year and distinct ISBN unverified."
+    },
+    {
+      "id": "en-historiography-craig-1971",
+      "work": "Historiography: Secular and Religious",
+      "title": "Historiography: Secular and Religious",
+      "language": "en",
+      "publisher": "The Craig Press",
+      "country": "US",
+      "year": 1971,
+      "format": "book",
+      "status": "published",
+      "source": "https://www.ohioacademyofhistory.org/wp-content/uploads/2009/12/OAH_1972_09.pdf#page=12",
+      "sourceType": "bibliographic-source",
+      "recorded": "2026-12-15",
+      "notePT": "Edição histórica citada em boletim de setembro de 1972; acesso integral não presumido.",
+      "noteEN": "Historical edition cited in September 1972 newsletter; full access not assumed."
+    },
+    {
+      "id": "pt-evil-logos",
+      "work": "God and Evil: The Problem Solved",
+      "title": "Deus e o Mal",
+      "language": "pt",
+      "publisher": "Editora Monergismo",
+      "format": "ebook",
+      "status": "published",
+      "source": "https://www.logos.com/product/190177/deus-e-o-mal",
+      "sourceType": "bookseller-catalogue",
+      "recorded": "2026-12-15",
+      "notePT": "Formato digital Logos; ano e ISBN exibidos correspondem à edição de origem de 2014; data digital e ISBN próprio não comprovados.",
+      "noteEN": "Logos digital format; displayed year and ISBN refer to 2014 source edition; digital release date and distinct ISBN unverified."
     }
   ],
   "history": [
@@ -1721,6 +1760,13 @@ const GHC_EDITION_RADAR = {
       "count": 3,
       "pt": "Duas edições históricas inglesas e um formato digital Logos individualizados; ficha brasileira de Senhor Deus da Verdade enriquecida sem duplicação.",
       "en": "Two historical English editions and one Logos digital format identified; Brazilian Lord God of Truth record enriched without duplication."
+    },
+    {
+      "date": "2026-12-15",
+      "type": "audit",
+      "count": 2,
+      "pt": "Duas edições/formatos individualizados; três fichas existentes enriquecidas com evidência editorial e catalográfica.",
+      "en": "Two editions/formats identified; three existing records enriched with publisher and catalogue evidence."
     }
   ],
   "sources": [
