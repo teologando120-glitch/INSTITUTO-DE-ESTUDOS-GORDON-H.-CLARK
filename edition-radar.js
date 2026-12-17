@@ -1,7 +1,7 @@
 /* Bibliographic edition records. Only evidence-backed entries; no inferred translations. */
 const GHC_EDITION_RADAR = {
   "schemaVersion": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "initial": "2026-12-01",
   "languages": [
     "en",
@@ -228,7 +228,14 @@ const GHC_EDITION_RADAR = {
       "format": "book",
       "source": "https://www.editoramonergismo.com.br/livro/william-james-e-john-dewey",
       "sourceType": "publisher",
-      "recorded": "2026-12-01"
+      "recorded": "2026-12-01",
+      "year": 2016,
+      "isbn": "9788569980063",
+      "translator": "William Bottazzini",
+      "reviewer": "Felipe Sabino de Araújo Neto; Rogério Portella",
+      "additionalSource": "https://www.magazineluiza.com.br/william-james-e-john-dewey-clark-gordon-h-isbn-9788569980063-monergismo/p/dck307efe5/li/liao/?seller_id=saggradaimmagem",
+      "notePT": "ISBN corroborado por catálogo livreiro; ano e créditos conferidos na ficha CIP e página de direitos reproduzidas por terceiro (direitos da reprodução não verificados; nenhuma cópia vinculada). Metadados complementados em 2026-12-16.",
+      "noteEN": "ISBN corroborated by bookseller catalogue; year and credits checked against CIP and copyright page reproduced by a third party (reproduction rights unverified; no copy linked). Metadata enriched on 2026-12-16."
     },
     {
       "id": "pt-essays",
@@ -1767,6 +1774,13 @@ const GHC_EDITION_RADAR = {
       "count": 2,
       "pt": "Duas edições/formatos individualizados; três fichas existentes enriquecidas com evidência editorial e catalográfica.",
       "en": "Two editions/formats identified; three existing records enriched with publisher and catalogue evidence."
+    },
+    {
+      "date": "2026-12-16",
+      "type": "audit",
+      "count": 0,
+      "pt": "Ficha brasileira de William James e John Dewey enriquecida; nenhum novo registro.",
+      "en": "Brazilian William James and John Dewey record enriched; no new records."
     }
   ],
   "sources": [
