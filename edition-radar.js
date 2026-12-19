@@ -1,7 +1,7 @@
 /* Bibliographic edition records. Only evidence-backed entries; no inferred translations. */
 const GHC_EDITION_RADAR = {
   "schemaVersion": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "initial": "2026-12-01",
   "languages": [
     "en",
@@ -302,9 +302,11 @@ const GHC_EDITION_RADAR = {
       "source": "https://www.editoramonergismo.com.br/livro/tres-tipos-de-filosofia-religiosa",
       "sourceType": "publisher",
       "recorded": "2026-12-01",
-      "notePT": "A Verbum informa ISBN 9788562478741 e 2013 no cabeçalho; a ficha de produto digital informa 2019. A relação entre datas e formatos requer conferência editorial; não atribuir 2019 automaticamente à edição impressa.",
-      "noteEN": "Verbum lists ISBN 9788562478741 and 2013 in its header; digital product details list 2019. The relationship between dates and formats requires editorial verification; do not automatically assign 2019 to the print edition.",
-      "additionalSource": "https://verbum.com/product/190196/tres-tipos-de-filosofia-religiosa"
+      "notePT": "A Verbum informa ISBN 9788562478741 e 2013 no cabeçalho; a ficha de produto digital informa 2019. A relação entre datas e formatos requer conferência editorial; não atribuir 2019 automaticamente à edição impressa. Catálogo oficial confirma edição de 2013, brochura, 182 páginas; indisponível na consulta de 18/12/2026.",
+      "noteEN": "Verbum lists ISBN 9788562478741 and 2013 in its header; digital product details list 2019. The relationship between dates and formats requires editorial verification; do not automatically assign 2019 to the print edition. Publisher confirms 2013 edition, paperback, 182 pages; unavailable when checked on 2026-12-18.",
+      "additionalSource": "https://verbum.com/product/190196/tres-tipos-de-filosofia-religiosa",
+      "year": 2013,
+      "isbn": "9788562478741"
     },
     {
       "id": "pt-view",
@@ -883,8 +885,9 @@ const GHC_EDITION_RADAR = {
       "source": "https://www.trinitylectures.org/trinity-the-book-p-193.html",
       "sourceType": "publisher",
       "recorded": "2026-12-01",
-      "notePT": "Data de referência bibliográfica: 1985. Data da edição comercial específica não necessariamente coincidente.",
-      "noteEN": "Bibliographic reference year: 1985. The specific commercial edition may differ."
+      "notePT": "Data de referência bibliográfica: 1985. Data da edição comercial específica não necessariamente coincidente. Catálogo editorial identifica terceira edição, 2010, 186 páginas, oferecida como e-book; data de lançamento digital não determinada.",
+      "noteEN": "Bibliographic reference year: 1985. The specific commercial edition may differ. Publisher identifies third edition, 2010, 186 pages, offered as an e-book; digital release date undetermined.",
+      "year": 2010
     },
     {
       "id": "en-audit-what-do-presbyterians-believe",
@@ -1781,6 +1784,13 @@ const GHC_EDITION_RADAR = {
       "count": 0,
       "pt": "Ficha brasileira de William James e John Dewey enriquecida; nenhum novo registro.",
       "en": "Brazilian William James and John Dewey record enriched; no new records."
+    },
+    {
+      "date": "2026-12-18",
+      "type": "audit",
+      "count": 0,
+      "pt": "Duas fichas existentes enriquecidas com dados dos catálogos oficiais Monergismo e Trinity Foundation; nenhum novo registro.",
+      "en": "Two existing records enriched with official Monergismo and Trinity Foundation catalogue data; no new records."
     }
   ],
   "sources": [
