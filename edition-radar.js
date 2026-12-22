@@ -1,7 +1,7 @@
 /* Bibliographic edition records. Only evidence-backed entries; no inferred translations. */
 const GHC_EDITION_RADAR = {
   "schemaVersion": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "initial": "2026-12-01",
   "languages": [
     "en",
@@ -43,7 +43,10 @@ const GHC_EDITION_RADAR = {
       "format": "hardback",
       "source": "https://www.trinitylectures.org/logic-hardback-p-98.html",
       "sourceType": "publisher",
-      "recorded": "2026-12-01"
+      "recorded": "2026-12-01",
+      "year": 1998,
+      "notePT": "Edição em capa dura de 1998, 140 p.; publicação original de 1985, segundo a editora. Metadados conferidos em 2026-12-21.",
+      "noteEN": "1998 hardback, 140 pp.; originally published in 1985 according to the publisher. Metadata checked on 2026-12-21."
     },
     {
       "id": "en-view",
@@ -1791,6 +1794,13 @@ const GHC_EDITION_RADAR = {
       "count": 0,
       "pt": "Duas fichas existentes enriquecidas com dados dos catálogos oficiais Monergismo e Trinity Foundation; nenhum novo registro.",
       "en": "Two existing records enriched with official Monergismo and Trinity Foundation catalogue data; no new records."
+    },
+    {
+      "date": "2026-12-21",
+      "type": "audit",
+      "count": 0,
+      "pt": "Ficha de Logic em capa dura enriquecida com ano e paginação do catálogo oficial; nenhum novo registro.",
+      "en": "Logic hardback record enriched with year and pagination from the official catalogue; no new records."
     }
   ],
   "sources": [
